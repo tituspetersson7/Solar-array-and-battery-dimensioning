@@ -1,0 +1,21 @@
+# Python virtual environment (regenerate with: pip install -r requirements.txt, if present)
+MATLAB/Consumer/ramp_python/rampenv/
+__pycache__/
+*.pyc
+
+# Large generated simulation result banks (100s of MB each, exceed GitHub's file size limit;
+# regenerate by rerunning the MATLAB system scripts)
+MATLAB/Results/*/Bank_*.mat
+
+# Regenerable intermediate cache
+MATLAB/Generator/cache/
+
+# Reference literature PDFs (copyrighted papers; kept locally, not version-controlled)
+Literature/
+
+# Superseded manual backup zip
+MATLAB_backup_before_cleanup_*.zip
+
+# OS/editor junk
+.DS_Store
+Thumbs.db

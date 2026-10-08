@@ -1,0 +1,1498 @@
+validate_system started 03-Oct-2026 00:41:35
+
+================================================================ DODOMA
+Cached NASA data: Dodoma (2005-2024)
+
+Dodoma: pilot of 3 years for the array grid ...
+{Operation terminated by user during <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('household_surrogate>qmap', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Consumer\lib\household_surrogate.m', 90)" style="font-weight:bold">household_surrogate>qmap</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Consumer\lib\household_surrogate.m',90,0)">line 90</a>)
+
+
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('household_surrogate', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Consumer\lib\household_surrogate.m', 52)" style="font-weight:bold">household_surrogate</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Consumer\lib\household_surrogate.m',52,0)">line 52</a>)
+        E = sum(qmap(Z + mid, T0, T1, we, bin, nq), 1) / 60e3;
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('village_demand', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Consumer\lib\village_demand.m', 83)" style="font-weight:bold">village_demand</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Consumer\lib\village_demand.m',83,0)">line 83</a>)
+            L = household_surrogate(S, k, daytype, Mda);
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('system_year', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\system_year.m', 67)" style="font-weight:bold">system_year</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\system_year.m',67,0)">line 67</a>)
+Y.Dm = village_demand(C.R, cfg, Y.T_amb);
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('size_system', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\size_system.m', 70)" style="font-weight:bold">size_system</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\size_system.m',70,0)">line 70</a>)
+    Yr = system_year(C, 365, S.seed0 - y, S.slow_layer);
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('validate_system', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\validate_system.m', 50)" style="font-weight:bold">validate_system</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\validate_system.m',50,0)">line 50</a>)
+        Z = size_system(C, Sz);
+            ^^^^^^^^^^^^^^^^^^
+} 
+delete(gcp('nocreate'));          % close any pool that is already open
+parpool('Processes', 10);         % 10 workers, one per core
+Starting parallel pool (parpool) using the 'Processes' profile ...
+03-Oct-2026 00:53:21: Job Queued. Waiting for parallel pool job with ID 1 to start ...
+03-Oct-2026 00:54:24: Job Queued. Waiting for parallel pool job with ID 1 to start ...
+03-Oct-2026 00:55:24: Connected to 1 of 10 parallel pool workers.
+Connected to parallel pool with 10 workers.
+validate_system
+validate_system started 03-Oct-2026 00:57:00
+
+================================================================ DODOMA
+Cached NASA data: Dodoma (2005-2024)
+
+Dodoma: pilot of 3 years for the array grid ...
+  worst month of the pilot needs 39.3 kWp; grid 39.3-117.8 kWp (14 sizes)
+Dodoma: 200 years in 20 runs of 10, 14 array sizes, 99 % of years
+  [ 1/20] run    2 (10 years) deepest year [kWh] at array  x1.00   3897  x1.40    699  x3.00    208   1800 s | 30.0 min, ~9.5 h left
+  [ 2/20] run    3 (10 years) deepest year [kWh] at array  x1.00   5186  x1.40    898  x3.00    277   1801 s | 30.1 min, ~4.5 h left
+  [ 3/20] run    6 (10 years) deepest year [kWh] at array  x1.00   5999  x1.40    677  x3.00    292   1801 s | 30.1 min, ~2.8 h left
+  [ 4/20] run    9 (10 years) deepest year [kWh] at array  x1.00   3866  x1.40    662  x3.00    212   1801 s | 30.1 min, ~2.0 h left
+  [ 5/20] run   10 (10 years) deepest year [kWh] at array  x1.00   4270  x1.40    593  x3.00    264   1801 s | 30.1 min, ~1.5 h left
+  [ 6/20] run    4 (10 years) deepest year [kWh] at array  x1.00   5516  x1.40    770  x3.00    320   1802 s | 30.1 min, ~1.2 h left
+  [ 7/20] run    1 (10 years) deepest year [kWh] at array  x1.00   3694  x1.40    457  x3.00    201   1803 s | 30.1 min, ~56.0 min left
+  [ 8/20] run    8 (10 years) deepest year [kWh] at array  x1.00   3246  x1.40    590  x3.00    274   1803 s | 30.1 min, ~45.2 min left
+  [ 9/20] run    5 (10 years) deepest year [kWh] at array  x1.00   8799  x1.40   1002  x3.00    317   1803 s | 30.1 min, ~36.8 min left
+  [10/20] run    7 (10 years) deepest year [kWh] at array  x1.00   3249  x1.40    657  x3.00    231   1804 s | 30.1 min, ~30.1 min left
+  [11/20] run   20 (10 years) deepest year [kWh] at array  x1.00   4260  x1.40    769  x3.00    251    935 s | 45.6 min, ~37.3 min left
+  [12/20] run   12 (10 years) deepest year [kWh] at array  x1.00   5992  x1.40    888  x3.00    211    938 s | 45.7 min, ~30.4 min left
+  [13/20] run   18 (10 years) deepest year [kWh] at array  x1.00   6977  x1.40    414  x3.00    227    936 s | 45.7 min, ~24.6 min left
+  [14/20] run   13 (10 years) deepest year [kWh] at array  x1.00   5304  x1.40    651  x3.00    225    939 s | 45.7 min, ~19.6 min left
+  [15/20] run   14 (10 years) deepest year [kWh] at array  x1.00   3459  x1.40    916  x3.00    200    938 s | 45.7 min, ~15.2 min left
+  [16/20] run   11 (10 years) deepest year [kWh] at array  x1.00   5235  x1.40    720  x3.00    180    938 s | 45.7 min, ~11.4 min left
+  [17/20] run   19 (10 years) deepest year [kWh] at array  x1.00   4837  x1.40    763  x3.00    195    940 s | 45.7 min, ~8.1 min left
+  [18/20] run   15 (10 years) deepest year [kWh] at array  x1.00   4717  x1.40    859  x3.00    220    938 s | 45.7 min, ~5.1 min left
+  [19/20] run   16 (10 years) deepest year [kWh] at array  x1.00   5426  x1.40    809  x3.00    241    942 s | 45.7 min, ~2.4 min left
+  [20/20] run   17 (10 years) deepest year [kWh] at array  x1.00   4442  x1.40    601  x3.00    197    940 s | 45.7 min, ~0.0 min left
+[Warning: elasticity never below 1 in the grid: largest array; extend S.factors] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('size_system', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\size_system.m', 139)" style="font-weight:bold">size_system</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\size_system.m',139,0)">line 139</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('validate_system', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\validate_system.m', 50)" style="font-weight:bold">validate_system</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\validate_system.m',50,0)">line 50</a>)] 
+
+Dodoma, 100 households, demand 178.7 kWh/day (critical 51.5), 200 years, R_s = 1.31
+  worst month of the mean year needs 39.3 kWp (R0); every month balances in 99 % of years from 55.2 kWp
+  battery that covers a share of years, usable kWh (critical only at 99 %); elast. = % battery saved per % more array
+    xR0     kWp    /hh     r  months     E90%     E95%     E99%   days   P kW  E_crit  spill  bad d.  cycles  longest  elast.
+   1.00    39.3   0.39  1.09      0%   4847.1   5553.6   7820.9  43.76   38.8    53.4     2%     41%       6   296.9d   14.73
+   1.05    41.2   0.41  1.15      2%   2728.5   3166.1   3811.7  21.33   38.8    50.5     7%     32%      12   188.1d    5.62
+   1.10    43.2   0.43  1.20     14%   1923.0   2299.2   2934.9  16.42   38.8    48.6    11%     25%      15    71.9d    5.54
+   1.15    45.2   0.45  1.26     40%   1431.0   1671.6   2294.6  12.84   38.8    46.8    15%     19%      19    45.4d    5.18
+   1.20    47.1   0.47  1.31     59%   1183.6   1351.6   1840.8  10.30   38.8    44.9    18%     15%      24    30.4d    4.90
+   1.30    51.1   0.51  1.42     90%    816.2    986.1   1243.6   6.96   38.8    41.2    25%     10%      35    16.9d    3.95
+   1.40    55.0   0.55  1.53     98%    656.3    766.2    928.1   5.19   38.8    37.4    30%      7%      46    10.8d    2.95
+   1.50    58.9   0.59  1.64    100%    540.8    657.8    757.4   4.24   38.8    37.2    35%      5%      56     7.9d    1.13
+   1.60    62.8   0.63  1.75    100%    466.7    590.5    704.1   3.94   38.8    37.1    39%      3%      60     6.0d    1.11
+   1.80    70.7   0.71  1.97    100%    381.5    478.5    617.5   3.46   38.8    36.9    46%      2%      67     3.9d    1.35
+   2.00    78.5   0.79  2.18    100%    326.0    398.3    535.7   3.00   38.8    36.8    51%      1%      77     2.9d    1.63
+   2.25    88.4   0.88  2.46    100%    281.0    348.5    442.2   2.47   38.8    36.6    57%      1%      92     1.9d    1.55
+   2.50    98.2   0.98  2.73    100%    253.3    303.0    375.4   2.10   38.8    36.5    61%      0%     108     1.8d    1.15
+   3.00   117.8   1.18  3.28    100%    212.8    246.0    304.4   1.70   38.8    36.3    68%      0%     131     0.9d       -  <- design
+
+  design (elasticity never below 1 in the grid: largest array, 99 % of years, empirical):
+    array    117.8 kWp (1.18 per household, 3.00 x R0), annual output / demand r = 3.28
+    battery  304.4 kWh usable +/- 17.8 (s.e.), 338.2 kWh nominal, 1.70 days of demand, 38.8 kW
+    critical load only would need 36.3 kWh usable
+    through the battery f_b = 0.58, 131 cycles per year, spilled 68 % of PV
+
+Dodoma: testing the design on 50 new years
+  Dodoma test [1/5] life   105  E_req   330.7 kWh (crit   35.8)  P  35.6 kW  FAIL  unserved crit  10.91 kWh, deferrable served 100.0 %, min SOC 0.10 | pass 0/1 (0.0 %)   539 s | 9.0 min done, ~35.9 min left
+  Dodoma test [2/5] life   104  E_req   263.2 kWh (crit   35.5)  P  35.6 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.21 | pass 1/2 (50.0 %)   539 s | 9.0 min done, ~13.5 min left
+  Dodoma test [3/5] life   102  E_req   181.8 kWh (crit   36.1)  P  35.5 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.45 | pass 2/3 (66.7 %)   539 s | 9.0 min done, ~6.0 min left
+  Dodoma test [4/5] life   103  E_req   180.2 kWh (crit   35.9)  P  38.4 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.41 | pass 3/4 (75.0 %)   540 s | 9.0 min done, ~2.3 min left
+  Dodoma test [5/5] life   101  E_req   239.4 kWh (crit   36.1)  P  35.4 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.28 | pass 4/5 (80.0 %)   540 s | 9.0 min done, ~0.0 min left
+  Dodoma test 5 lifetimes in 9.0 min
+  98.0 % of 50 new years with nothing unserved (expect 99.0 +/- 1.4 %), deferrable served 100.0 %
+Saved Results/SystemSizing_dodoma.mat (57 min)
+
+================================================================ MALMO
+Cached NASA data: Malmo (2005-2024)
+
+Malmo: pilot of 3 years for the array grid ...
+  worst month of the pilot needs 710.1 kWp; grid 710.1-2130.4 kWp (14 sizes)
+Malmo: 200 years in 20 runs of 10, 14 array sizes, 99 % of years
+  [ 1/20] run    7 (10 years) deepest year [kWh] at array  x1.00   1159  x1.40    545  x3.00    217    875 s | 14.6 min, ~4.6 h left
+  [ 2/20] run   10 (10 years) deepest year [kWh] at array  x1.00   1115  x1.40    663  x3.00    247    877 s | 14.6 min, ~2.2 h left
+  [ 3/20] run    6 (10 years) deepest year [kWh] at array  x1.00   1133  x1.40    560  x3.00    218    881 s | 14.7 min, ~1.4 h left
+  [ 4/20] run    1 (10 years) deepest year [kWh] at array  x1.00   1388  x1.40    664  x3.00    221    882 s | 14.7 min, ~58.8 min left
+  [ 5/20] run    2 (10 years) deepest year [kWh] at array  x1.00   1032  x1.40    439  x3.00    264    882 s | 14.7 min, ~44.1 min left
+  [ 6/20] run    8 (10 years) deepest year [kWh] at array  x1.00   1149  x1.40    548  x3.00    282    883 s | 14.7 min, ~34.3 min left
+  [ 7/20] run    4 (10 years) deepest year [kWh] at array  x1.00   1151  x1.40    654  x3.00    327    883 s | 14.7 min, ~27.3 min left
+  [ 8/20] run    5 (10 years) deepest year [kWh] at array  x1.00   1456  x1.40    659  x3.00    220    884 s | 14.7 min, ~22.1 min left
+  [ 9/20] run    3 (10 years) deepest year [kWh] at array  x1.00    969  x1.40    462  x3.00    221    884 s | 14.7 min, ~18.0 min left
+  [10/20] run    9 (10 years) deepest year [kWh] at array  x1.00    780  x1.40    366  x3.00    218    885 s | 14.8 min, ~14.8 min left
+  [11/20] run   16 (10 years) deepest year [kWh] at array  x1.00   1001  x1.40    385  x3.00    205    750 s | 27.1 min, ~22.2 min left
+  [12/20] run   20 (10 years) deepest year [kWh] at array  x1.00   1514  x1.40    624  x3.00    226    749 s | 27.1 min, ~18.1 min left
+  [13/20] run   11 (10 years) deepest year [kWh] at array  x1.00    936  x1.40    445  x3.00    222    751 s | 27.2 min, ~14.7 min left
+  [14/20] run   13 (10 years) deepest year [kWh] at array  x1.00   1548  x1.40    572  x3.00    253    751 s | 27.2 min, ~11.7 min left
+  [15/20] run   15 (10 years) deepest year [kWh] at array  x1.00   1357  x1.40    588  x3.00    229    753 s | 27.2 min, ~9.1 min left
+  [16/20] run   14 (10 years) deepest year [kWh] at array  x1.00   1225  x1.40    528  x3.00    264    752 s | 27.2 min, ~6.8 min left
+  [17/20] run   17 (10 years) deepest year [kWh] at array  x1.00    684  x1.40    457  x3.00    261    751 s | 27.3 min, ~4.8 min left
+  [18/20] run   19 (10 years) deepest year [kWh] at array  x1.00   1188  x1.40    360  x3.00    211    752 s | 27.3 min, ~3.0 min left
+  [19/20] run   12 (10 years) deepest year [kWh] at array  x1.00   1585  x1.40    455  x3.00    246    752 s | 27.3 min, ~1.4 min left
+  [20/20] run   18 (10 years) deepest year [kWh] at array  x1.00   1266  x1.40    656  x3.00    240    751 s | 27.3 min, ~0.0 min left
+
+Malmo, 100 households, demand 145.4 kWh/day (critical 48.1), 200 years, R_s = 26.37
+  worst month of the mean year needs 710.1 kWp (R0); every month balances in 99 % of years from 849.2 kWp
+  battery that covers a share of years, usable kWh (critical only at 99 %); elast. = % battery saved per % more array
+    xR0     kWp    /hh     r  months     E90%     E95%     E99%   days   P kW  E_crit  spill  bad d.  cycles  longest  elast.
+   1.00   710.1   7.10 12.27     80%   1116.3   1206.5   1531.0  10.53   32.1    73.6    91%      8%      21    22.4d    3.00
+   1.05   745.7   7.46 12.89     88%    911.3   1052.7   1322.6   9.10   32.1    69.7    92%      7%      24    16.9d    3.26
+   1.10   781.2   7.81 13.50     95%    844.0    900.9   1136.6   7.82   32.1    66.5    92%      7%      28    13.9d    3.02
+   1.15   816.7   8.17 14.12     98%    739.0    809.1    993.7   6.83   32.1    64.3    92%      6%      32    10.9d    2.18
+   1.20   852.2   8.52 14.73     99%    664.7    747.4    905.8   6.23   32.1    62.4    93%      6%      35     8.9d    2.40
+   1.30   923.2   9.23 15.96    100%    558.8    629.5    747.5   5.14   32.1    57.5    93%      5%      42     6.9d    1.66
+   1.40   994.2   9.94 17.18    100%    497.5    564.9    661.0   4.55   32.1    53.6    94%      4%      47     5.9d    1.59
+   1.50  1065.2  10.65 18.41    100%    441.5    511.8    592.2   4.07   32.1    50.7    94%      3%      53     4.9d    1.08
+   1.60  1136.2  11.36 19.64    100%    402.6    472.3    552.3   3.80   32.1    50.4    95%      3%      56     3.9d    1.10
+   1.80  1278.3  12.78 22.09    100%    346.9    416.8    484.9   3.33   32.1    50.3    95%      2%      64     3.0d    1.27
+   2.00  1420.3  14.20 24.55    100%    313.5    366.8    424.3   2.92   32.1    50.3    96%      1%      73     2.9d    1.23
+   2.25  1597.8  15.98 27.62    100%    282.2    316.1    367.1   2.52   32.1    50.2    96%      1%      84     1.9d    0.91  <- design
+   2.50  1775.4  17.75 30.69    100%    253.8    276.2    333.5   2.29   32.1    50.1    97%      1%      93     1.9d    1.10
+   3.00  2130.4  21.30 36.82    100%    220.3    238.6    272.9   1.88   32.1    50.0    97%      0%     113     1.8d       -
+
+  design (knee: elasticity first below 1, 99 % of years, empirical):
+    array    1597.8 kWp (15.98 per household, 2.25 x R0), annual output / demand r = 27.62
+    battery  367.1 kWh usable +/- 31.1 (s.e.), 407.8 kWh nominal, 2.52 days of demand, 32.1 kW
+    critical load only would need 50.2 kWh usable
+    through the battery f_b = 0.55, 84 cycles per year, spilled 96 % of PV
+
+Malmo: testing the design on 50 new years
+  Malmo test [1/5] life   105  E_req   349.8 kWh (crit   49.9)  P  29.4 kW  FAIL  unserved crit 185.24 kWh, deferrable served  99.9 %, min SOC 0.10 | pass 0/1 (0.0 %)   446 s | 7.5 min done, ~29.8 min left
+  Malmo test [2/5] life   104  E_req   281.9 kWh (crit   49.4)  P  30.6 kW  FAIL  unserved crit 374.53 kWh, deferrable served  99.7 %, min SOC 0.10 | pass 0/2 (0.0 %)   447 s | 7.5 min done, ~11.2 min left
+  Malmo test [3/5] life   102  E_req   261.2 kWh (crit   49.4)  P  31.7 kW  FAIL  unserved crit  20.41 kWh, deferrable served 100.0 %, min SOC 0.10 | pass 0/3 (0.0 %)   448 s | 7.5 min done, ~5.0 min left
+  Malmo test [4/5] life   101  E_req   324.9 kWh (crit   49.6)  P  30.5 kW  FAIL  unserved crit 128.70 kWh, deferrable served  99.9 %, min SOC 0.10 | pass 0/4 (0.0 %)   448 s | 7.5 min done, ~1.9 min left
+  Malmo test [5/5] life   103  E_req   260.9 kWh (crit   49.6)  P  33.3 kW  FAIL  unserved crit 199.43 kWh, deferrable served  99.9 %, min SOC 0.10 | pass 0/5 (0.0 %)   448 s | 7.5 min done, ~0.0 min left
+  Malmo test 5 lifetimes in 7.5 min
+  60.0 % of 50 new years with nothing unserved (expect 99.0 +/- 1.4 %), deferrable served 99.9 %
+Saved Results/SystemSizing_malmo.mat (36 min)
+
+================================================================ SUMMARY
+99 % of years (empirical), 100 households, finished 03-Oct-2026 02:30:44 after 1.6 h
+  Dodoma    117.8 kWp (3.00 x R0, 1.18/hh)    304.4 kWh usable (1.70 days)   38.8 kW  critical  36.3 kWh  test  98.0 %
+  Malmo    1597.8 kWp (2.25 x R0, 15.98/hh)    367.1 kWh usable (2.52 days)   32.1 kW  critical  50.2 kWh  test  60.0 %
+validate_system started 03-Oct-2026 10:23:33
+
+================================================================ DODOMA
+Cached NASA data: Dodoma (2005-2024)
+Dodoma: generating 200 years of weather and demand (saved to C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Results\Bank_dodoma.mat)
+  [  1/200] year generated in  85 s | 1.4 min, ~4.7 h left
+  [  2/200] year generated in  85 s | 1.4 min, ~2.4 h left
+  [  3/200] year generated in  85 s | 1.4 min, ~1.6 h left
+  [  4/200] year generated in  85 s | 1.5 min, ~1.2 h left
+  [  5/200] year generated in  86 s | 1.5 min, ~56.8 min left
+  [  6/200] year generated in  86 s | 1.5 min, ~47.1 min left
+  [  7/200] year generated in  86 s | 1.5 min, ~40.2 min left
+  [  8/200] year generated in  86 s | 1.5 min, ~35.0 min left
+  [  9/200] year generated in  86 s | 1.5 min, ~30.9 min left
+  [ 10/200] year generated in  86 s | 1.5 min, ~27.7 min left
+  [ 11/200] year generated in  79 s | 2.8 min, ~47.4 min left
+  [ 12/200] year generated in  80 s | 2.8 min, ~43.5 min left
+  [ 13/200] year generated in  80 s | 2.8 min, ~40.2 min left
+  [ 14/200] year generated in  80 s | 2.8 min, ~37.1 min left
+  [ 15/200] year generated in  80 s | 2.8 min, ~34.4 min left
+  [ 16/200] year generated in  81 s | 2.8 min, ~32.3 min left
+  [ 17/200] year generated in  81 s | 2.8 min, ~30.2 min left
+  [ 18/200] year generated in  81 s | 2.8 min, ~28.6 min left
+  [ 19/200] year generated in  82 s | 2.8 min, ~26.9 min left
+  [ 20/200] year generated in  82 s | 2.8 min, ~25.6 min left
+  [ 21/200] year generated in  77 s | 4.0 min, ~34.4 min left
+  [ 22/200] year generated in  77 s | 4.1 min, ~32.8 min left
+  [ 23/200] year generated in  77 s | 4.1 min, ~31.2 min left
+  [ 24/200] year generated in  77 s | 4.1 min, ~29.9 min left
+  [ 25/200] year generated in  78 s | 4.1 min, ~28.6 min left
+  [ 26/200] year generated in  78 s | 4.1 min, ~27.5 min left
+  [ 27/200] year generated in  78 s | 4.1 min, ~26.3 min left
+  [ 28/200] year generated in  78 s | 4.1 min, ~25.3 min left
+  [ 29/200] year generated in  78 s | 4.1 min, ~24.3 min left
+  [ 30/200] year generated in  78 s | 4.1 min, ~23.4 min left
+  [ 31/200] year generated in  76 s | 5.3 min, ~28.9 min left
+  [ 32/200] year generated in  76 s | 5.3 min, ~27.9 min left
+  [ 33/200] year generated in  76 s | 5.3 min, ~27.0 min left
+  [ 34/200] year generated in  76 s | 5.3 min, ~26.1 min left
+  [ 35/200] year generated in  76 s | 5.4 min, ~25.2 min left
+  [ 36/200] year generated in  77 s | 5.4 min, ~24.5 min left
+  [ 37/200] year generated in  77 s | 5.4 min, ~23.7 min left
+  [ 38/200] year generated in  77 s | 5.4 min, ~23.0 min left
+  [ 39/200] year generated in  77 s | 5.4 min, ~22.3 min left
+  [ 40/200] year generated in  77 s | 5.4 min, ~21.6 min left
+  [ 41/200] year generated in  74 s | 6.6 min, ~25.4 min left
+  [ 42/200] year generated in  75 s | 6.6 min, ~24.7 min left
+  [ 43/200] year generated in  75 s | 6.6 min, ~24.0 min left
+  [ 44/200] year generated in  75 s | 6.6 min, ~23.3 min left
+  [ 45/200] year generated in  74 s | 6.6 min, ~22.7 min left
+  [ 46/200] year generated in  75 s | 6.6 min, ~22.2 min left
+  [ 47/200] year generated in  75 s | 6.6 min, ~21.6 min left
+  [ 48/200] year generated in  75 s | 6.7 min, ~21.1 min left
+  [ 49/200] year generated in  75 s | 6.7 min, ~20.5 min left
+  [ 50/200] year generated in  75 s | 6.7 min, ~20.0 min left
+  [ 51/200] year generated in  71 s | 7.7 min, ~22.6 min left
+  [ 52/200] year generated in  71 s | 7.8 min, ~22.1 min left
+  [ 53/200] year generated in  72 s | 7.8 min, ~21.5 min left
+  [ 54/200] year generated in  72 s | 7.8 min, ~21.0 min left
+  [ 55/200] year generated in  72 s | 7.8 min, ~20.5 min left
+  [ 56/200] year generated in  72 s | 7.8 min, ~20.1 min left
+  [ 57/200] year generated in  72 s | 7.8 min, ~19.7 min left
+  [ 58/200] year generated in  72 s | 7.9 min, ~19.2 min left
+  [ 59/200] year generated in  72 s | 7.9 min, ~18.8 min left
+  [ 60/200] year generated in  73 s | 7.9 min, ~18.3 min left
+  [ 61/200] year generated in  71 s | 8.9 min, ~20.4 min left
+  [ 62/200] year generated in  71 s | 8.9 min, ~19.9 min left
+  [ 63/200] year generated in  72 s | 9.0 min, ~19.5 min left
+  [ 64/200] year generated in  72 s | 9.0 min, ~19.1 min left
+  [ 65/200] year generated in  71 s | 9.0 min, ~18.7 min left
+  [ 66/200] year generated in  72 s | 9.0 min, ~18.3 min left
+  [ 67/200] year generated in  72 s | 9.0 min, ~18.0 min left
+  [ 68/200] year generated in  71 s | 9.0 min, ~17.6 min left
+  [ 69/200] year generated in  72 s | 9.0 min, ~17.2 min left
+  [ 70/200] year generated in  72 s | 9.1 min, ~16.8 min left
+  [ 71/200] year generated in  72 s | 10.1 min, ~18.4 min left
+  [ 72/200] year generated in  73 s | 10.2 min, ~18.1 min left
+  [ 73/200] year generated in  73 s | 10.2 min, ~17.7 min left
+  [ 74/200] year generated in  73 s | 10.2 min, ~17.4 min left
+  [ 75/200] year generated in  73 s | 10.2 min, ~17.0 min left
+  [ 76/200] year generated in  73 s | 10.3 min, ~16.7 min left
+  [ 77/200] year generated in  74 s | 10.3 min, ~16.4 min left
+  [ 78/200] year generated in  74 s | 10.3 min, ~16.1 min left
+  [ 79/200] year generated in  74 s | 10.3 min, ~15.7 min left
+  [ 80/200] year generated in  74 s | 10.3 min, ~15.4 min left
+  [ 81/200] year generated in  73 s | 11.3 min, ~16.7 min left
+  [ 82/200] year generated in  74 s | 11.4 min, ~16.4 min left
+  [ 83/200] year generated in  74 s | 11.4 min, ~16.1 min left
+  [ 84/200] year generated in  74 s | 11.4 min, ~15.8 min left
+  [ 85/200] year generated in  74 s | 11.4 min, ~15.5 min left
+  [ 86/200] year generated in  75 s | 11.5 min, ~15.2 min left
+  [ 87/200] year generated in  74 s | 11.5 min, ~15.0 min left
+  [ 88/200] year generated in  74 s | 11.5 min, ~14.7 min left
+  [ 89/200] year generated in  75 s | 11.5 min, ~14.4 min left
+  [ 90/200] year generated in  74 s | 11.5 min, ~14.1 min left
+  [ 91/200] year generated in  74 s | 12.6 min, ~15.1 min left
+  [ 92/200] year generated in  74 s | 12.6 min, ~14.8 min left
+  [ 93/200] year generated in  74 s | 12.6 min, ~14.5 min left
+  [ 94/200] year generated in  74 s | 12.7 min, ~14.3 min left
+  [ 95/200] year generated in  74 s | 12.7 min, ~14.0 min left
+  [ 96/200] year generated in  73 s | 12.7 min, ~13.8 min left
+  [ 97/200] year generated in  74 s | 12.7 min, ~13.5 min left
+  [ 98/200] year generated in  74 s | 12.7 min, ~13.3 min left
+  [ 99/200] year generated in  74 s | 12.8 min, ~13.0 min left
+  [100/200] year generated in  74 s | 12.8 min, ~12.8 min left
+  [101/200] year generated in  71 s | 13.8 min, ~13.5 min left
+  [102/200] year generated in  72 s | 13.8 min, ~13.3 min left
+  [103/200] year generated in  72 s | 13.8 min, ~13.0 min left
+  [104/200] year generated in  71 s | 13.8 min, ~12.8 min left
+  [105/200] year generated in  71 s | 13.8 min, ~12.5 min left
+  [106/200] year generated in  72 s | 13.9 min, ~12.3 min left
+  [107/200] year generated in  72 s | 13.9 min, ~12.1 min left
+  [108/200] year generated in  72 s | 13.9 min, ~11.9 min left
+  [109/200] year generated in  72 s | 14.0 min, ~11.6 min left
+  [110/200] year generated in  73 s | 14.0 min, ~11.4 min left
+  [111/200] year generated in  72 s | 15.0 min, ~12.0 min left
+  [112/200] year generated in  72 s | 15.0 min, ~11.8 min left
+  [113/200] year generated in  72 s | 15.0 min, ~11.6 min left
+  [114/200] year generated in  72 s | 15.1 min, ~11.4 min left
+  [115/200] year generated in  72 s | 15.1 min, ~11.1 min left
+  [116/200] year generated in  72 s | 15.1 min, ~11.0 min left
+  [117/200] year generated in  73 s | 15.1 min, ~10.7 min left
+  [118/200] year generated in  72 s | 15.1 min, ~10.5 min left
+  [119/200] year generated in  72 s | 15.2 min, ~10.3 min left
+  [120/200] year generated in  73 s | 15.2 min, ~10.1 min left
+  [121/200] year generated in  73 s | 16.2 min, ~10.6 min left
+  [122/200] year generated in  73 s | 16.2 min, ~10.4 min left
+  [123/200] year generated in  73 s | 16.3 min, ~10.2 min left
+  [124/200] year generated in  73 s | 16.3 min, ~10.0 min left
+  [125/200] year generated in  73 s | 16.3 min, ~9.8 min left
+  [126/200] year generated in  73 s | 16.4 min, ~9.6 min left
+  [127/200] year generated in  74 s | 16.4 min, ~9.4 min left
+  [128/200] year generated in  74 s | 16.4 min, ~9.2 min left
+  [129/200] year generated in  74 s | 16.4 min, ~9.0 min left
+  [130/200] year generated in  74 s | 16.4 min, ~8.8 min left
+  [131/200] year generated in  73 s | 17.4 min, ~9.2 min left
+  [132/200] year generated in  72 s | 17.4 min, ~9.0 min left
+  [133/200] year generated in  72 s | 17.5 min, ~8.8 min left
+  [134/200] year generated in  72 s | 17.5 min, ~8.6 min left
+  [135/200] year generated in  73 s | 17.5 min, ~8.4 min left
+  [136/200] year generated in  73 s | 17.6 min, ~8.3 min left
+  [137/200] year generated in  72 s | 17.6 min, ~8.1 min left
+  [138/200] year generated in  72 s | 17.6 min, ~7.9 min left
+  [139/200] year generated in  72 s | 17.6 min, ~7.7 min left
+  [140/200] year generated in  72 s | 17.6 min, ~7.5 min left
+  [141/200] year generated in  71 s | 18.6 min, ~7.8 min left
+  [142/200] year generated in  71 s | 18.6 min, ~7.6 min left
+  [143/200] year generated in  72 s | 18.7 min, ~7.4 min left
+  [144/200] year generated in  71 s | 18.7 min, ~7.3 min left
+  [145/200] year generated in  71 s | 18.7 min, ~7.1 min left
+  [146/200] year generated in  72 s | 18.8 min, ~6.9 min left
+  [147/200] year generated in  72 s | 18.8 min, ~6.8 min left
+  [148/200] year generated in  72 s | 18.8 min, ~6.6 min left
+  [149/200] year generated in  72 s | 18.8 min, ~6.4 min left
+  [150/200] year generated in  72 s | 18.8 min, ~6.3 min left
+  [151/200] year generated in  71 s | 19.8 min, ~6.4 min left
+  [152/200] year generated in  71 s | 19.8 min, ~6.3 min left
+  [153/200] year generated in  72 s | 19.9 min, ~6.1 min left
+  [154/200] year generated in  72 s | 19.9 min, ~5.9 min left
+  [155/200] year generated in  71 s | 19.9 min, ~5.8 min left
+  [156/200] year generated in  72 s | 20.0 min, ~5.6 min left
+  [157/200] year generated in  72 s | 20.0 min, ~5.5 min left
+  [158/200] year generated in  72 s | 20.0 min, ~5.3 min left
+  [159/200] year generated in  72 s | 20.0 min, ~5.2 min left
+  [160/200] year generated in  72 s | 20.0 min, ~5.0 min left
+  [161/200] year generated in  71 s | 21.0 min, ~5.1 min left
+  [162/200] year generated in  71 s | 21.0 min, ~4.9 min left
+  [163/200] year generated in  71 s | 21.1 min, ~4.8 min left
+  [164/200] year generated in  72 s | 21.1 min, ~4.6 min left
+  [165/200] year generated in  72 s | 21.1 min, ~4.5 min left
+  [166/200] year generated in  71 s | 21.2 min, ~4.3 min left
+  [167/200] year generated in  71 s | 21.2 min, ~4.2 min left
+  [168/200] year generated in  72 s | 21.2 min, ~4.0 min left
+  [169/200] year generated in  71 s | 21.2 min, ~3.9 min left
+  [170/200] year generated in  72 s | 21.2 min, ~3.7 min left
+  [171/200] year generated in  71 s | 22.1 min, ~3.8 min left
+  [172/200] year generated in  72 s | 22.2 min, ~3.6 min left
+  [173/200] year generated in  72 s | 22.2 min, ~3.5 min left
+  [174/200] year generated in  72 s | 22.2 min, ~3.3 min left
+  [175/200] year generated in  72 s | 22.3 min, ~3.2 min left
+  [176/200] year generated in  73 s | 22.4 min, ~3.1 min left
+  [177/200] year generated in  72 s | 22.4 min, ~2.9 min left
+  [178/200] year generated in  72 s | 22.4 min, ~2.8 min left
+  [179/200] year generated in  72 s | 22.4 min, ~2.6 min left
+  [180/200] year generated in  73 s | 22.4 min, ~2.5 min left
+  [181/200] year generated in  72 s | 23.3 min, ~2.4 min left
+  [182/200] year generated in  71 s | 23.4 min, ~2.3 min left
+  [183/200] year generated in  71 s | 23.4 min, ~2.2 min left
+  [184/200] year generated in  72 s | 23.4 min, ~2.0 min left
+  [185/200] year generated in  71 s | 23.4 min, ~1.9 min left
+  [186/200] year generated in  72 s | 23.6 min, ~1.8 min left
+  [187/200] year generated in  72 s | 23.6 min, ~1.6 min left
+  [188/200] year generated in  73 s | 23.6 min, ~1.5 min left
+  [189/200] year generated in  72 s | 23.6 min, ~1.4 min left
+  [190/200] year generated in  72 s | 23.6 min, ~1.2 min left
+  [191/200] year generated in  71 s | 24.5 min, ~1.2 min left
+  [192/200] year generated in  71 s | 24.6 min, ~1.0 min left
+  [193/200] year generated in  71 s | 24.6 min, ~0.9 min left
+  [194/200] year generated in  70 s | 24.6 min, ~0.8 min left
+  [195/200] year generated in  71 s | 24.6 min, ~0.6 min left
+  [196/200] year generated in  68 s | 24.7 min, ~0.5 min left
+  [197/200] year generated in  68 s | 24.7 min, ~0.4 min left
+  [198/200] year generated in  67 s | 24.7 min, ~0.2 min left
+  [199/200] year generated in  67 s | 24.7 min, ~0.1 min left
+  [200/200] year generated in  67 s | 24.7 min, ~0.0 min left
+Dodoma: month balance ...
+  R0 = 43.2 kWp, every month balances in 99 % of years from 55.2 kWp, R_s = 1.31
+Dodoma: curve over 31 arrays (43.2-172.7 kWp) ...
+  [ 1/31]    43.2 kWp  E99   2941.6 kWh  failing cycles   90.5 per year   0.2 min
+  [ 2/31]    47.5 kWp  E99   1771.0 kWh  failing cycles   54.0 per year   0.3 min
+  [ 3/31]    51.8 kWp  E99   1169.8 kWh  failing cycles   33.4 per year   0.5 min
+  [ 4/31]    56.1 kWp  E99    865.9 kWh  failing cycles   21.9 per year   0.6 min
+  [ 5/31]    60.5 kWp  E99    735.8 kWh  failing cycles   15.2 per year   0.7 min
+  [ 6/31]    64.8 kWp  E99    678.1 kWh  failing cycles   10.9 per year   0.9 min
+  [ 7/31]    69.1 kWp  E99    634.3 kWh  failing cycles    7.9 per year   1.0 min
+  [ 8/31]    73.4 kWp  E99    589.2 kWh  failing cycles    6.1 per year   1.2 min
+  [ 9/31]    77.7 kWp  E99    544.2 kWh  failing cycles    4.7 per year   1.3 min
+  [10/31]    82.0 kWp  E99    499.3 kWh  failing cycles    3.6 per year   1.4 min
+  [11/31]    86.4 kWp  E99    460.0 kWh  failing cycles    2.8 per year   1.6 min
+  [12/31]    90.7 kWp  E99    424.2 kWh  failing cycles    2.3 per year   1.7 min
+  [13/31]    95.0 kWp  E99    395.7 kWh  failing cycles    1.9 per year   1.8 min
+  [14/31]    99.3 kWp  E99    368.2 kWh  failing cycles    1.6 per year   2.0 min
+  [15/31]   103.6 kWp  E99    348.4 kWh  failing cycles    1.3 per year   2.1 min
+  [16/31]   107.9 kWp  E99    335.0 kWh  failing cycles    1.1 per year   2.3 min
+  [17/31]   112.3 kWp  E99    321.6 kWh  failing cycles    0.9 per year   2.4 min
+  [18/31]   116.6 kWp  E99    308.2 kWh  failing cycles    0.8 per year   2.6 min
+  [19/31]   120.9 kWp  E99    294.2 kWh  failing cycles    0.7 per year   2.7 min
+  [20/31]   125.2 kWp  E99    280.1 kWh  failing cycles    0.6 per year   2.9 min
+  [21/31]   129.5 kWp  E99    266.0 kWh  failing cycles    0.6 per year   3.0 min
+  [22/31]   133.9 kWp  E99    252.0 kWh  failing cycles    0.5 per year   3.1 min
+  [23/31]   138.2 kWp  E99    238.7 kWh  failing cycles    0.4 per year   3.3 min
+  [24/31]   142.5 kWp  E99    230.5 kWh  failing cycles    0.4 per year   3.4 min
+  [25/31]   146.8 kWp  E99    222.5 kWh  failing cycles    0.3 per year   3.5 min
+  [26/31]   151.1 kWp  E99    217.1 kWh  failing cycles    0.3 per year   3.6 min
+  [27/31]   155.4 kWp  E99    211.8 kWh  failing cycles    0.2 per year   3.8 min
+  [28/31]   159.8 kWp  E99    206.5 kWh  failing cycles    0.2 per year   3.9 min
+  [29/31]   164.1 kWp  E99    201.2 kWh  failing cycles    0.2 per year   4.1 min
+  [30/31]   168.4 kWp  E99    195.9 kWh  failing cycles    0.2 per year   4.2 min
+  [31/31]   172.7 kWp  E99    190.6 kWh  failing cycles    0.2 per year   4.4 min
+Dodoma: design for N = [1 2 5 10 20] failing cycles per year ...
+  N =    1:   110.6 kWp (2.56 x R0)  battery   326.6 kWh usable, charging limit 181 kW, 2 passes
+  N =    2:    93.8 kWp (2.17 x R0)  battery   403.5 kWh usable, charging limit 224 kW, 2 passes
+  N =    5:    76.6 kWp (1.78 x R0)  battery   555.5 kWh usable, charging limit 309 kW, 2 passes
+  N =   10:    65.8 kWp (1.53 x R0)  battery   667.3 kWh usable, charging limit 371 kW, 2 passes
+  N =   20:    57.2 kWp (1.33 x R0)  battery   808.8 kWh usable, charging limit 449 kW, 2 passes
+
+Dodoma, 100 households, demand 178.7 kWh/day (critical 51.5), 200 years, R_s = 1.31
+  R0 = 43.2 kWp (worst month of the mean year); every month balances in 99 % of years from 55.2 kWp
+
+  curve: battery covering a share of years (usable kWh), unlimited charging power
+    xR0     kWp    /hh     r  months fail/yr     E90%     E95%     E99%   days  E_crit   P kW  spill  longest
+   1.00    43.2   0.43  1.20     14%    90.5   1927.1   2305.2   2941.6  16.46    48.6   38.8    11%    71.9d
+   1.10    47.5   0.47  1.32     64%    54.0   1142.8   1308.2   1771.0   9.91    44.6   38.8    19%    28.9d
+   1.20    51.8   0.52  1.44     92%    33.4    765.4    938.7   1169.8   6.55    40.5   38.8    26%    14.9d
+   1.30    56.1   0.56  1.56    100%    21.9    611.2    736.8    865.9   4.84    37.2   38.8    32%     9.4d
+   1.40    60.5   0.60  1.68    100%    15.2    506.0    627.1    735.8   4.12    37.2   38.8    36%     6.9d
+   1.50    64.8   0.65  1.80    100%    10.9    435.2    560.0    678.1   3.79    37.1   38.8    41%     5.0d
+   1.60    69.1   0.69  1.92    100%     7.9    395.0    494.5    634.3   3.55    37.0   38.8    44%     4.8d
+   1.70    73.4   0.73  2.04    100%     6.1    361.6    449.2    589.2   3.30    36.9   38.8    48%     3.4d
+   1.80    77.7   0.78  2.16    100%     4.7    330.3    404.6    544.2   3.05    36.8   38.8    51%     2.9d
+   1.90    82.0   0.82  2.28    100%     3.6    308.2    373.6    499.3   2.79    36.7   38.8    53%     2.8d
+   2.00    86.4   0.86  2.40    100%     2.8    288.8    356.4    460.0   2.57    36.7   38.8    56%     2.0d
+   2.10    90.7   0.91  2.52    100%     2.3    270.7    339.1    424.2   2.37    36.6   38.8    58%     1.9d
+   2.20    95.0   0.95  2.64    100%     1.9    261.1    321.7    395.7   2.21    36.5   38.8    60%     1.8d
+   2.30    99.3   0.99  2.76    100%     1.6    250.1    297.0    368.2   2.06    36.4   38.8    61%     1.8d
+   2.40   103.6   1.04  2.88    100%     1.3    241.2    282.3    348.4   1.95    36.4   38.8    63%     1.8d
+   2.50   107.9   1.08  3.00    100%     1.1    236.4    270.3    335.0   1.87    36.4   38.8    65%     1.7d
+   2.60   112.3   1.12  3.12    100%     0.9    229.0    258.6    321.6   1.80    36.3   38.8    66%     1.0d
+   2.70   116.6   1.17  3.24    100%     0.8    215.8    248.5    308.2   1.72    36.3   38.8    67%     0.9d
+   2.80   120.9   1.21  3.36    100%     0.7    207.6    239.6    294.2   1.65    36.3   38.8    68%     0.9d
+   2.90   125.2   1.25  3.48    100%     0.6    202.2    230.1    280.1   1.57    36.2   38.8    69%     0.9d
+   3.00   129.5   1.30  3.60    100%     0.6    196.2    220.3    266.0   1.49    36.2   38.8    70%     0.9d
+   3.10   133.9   1.34  3.72    100%     0.5    188.7    213.8    252.0   1.41    36.2   38.8    71%     0.9d
+   3.20   138.2   1.38  3.84    100%     0.4    181.2    208.0    238.7   1.34    36.1   38.8    72%     0.9d
+   3.30   142.5   1.42  3.96    100%     0.4    176.6    200.5    230.5   1.29    36.1   38.8    73%     0.8d
+   3.40   146.8   1.47  4.08    100%     0.3    174.0    194.8    222.5   1.24    36.1   38.8    74%     0.8d
+   3.50   151.1   1.51  4.20    100%     0.3    169.8    189.0    217.1   1.21    36.0   38.8    75%     0.8d
+   3.60   155.4   1.55  4.32    100%     0.2    166.3    182.9    211.8   1.19    36.0   38.8    75%     0.8d
+   3.70   159.8   1.60  4.44    100%     0.2    166.1    175.7    206.5   1.16    36.0   38.8    76%     0.8d
+   3.80   164.1   1.64  4.56    100%     0.2    165.1    173.4    201.2   1.13    36.0   38.8    77%     0.8d
+   3.90   168.4   1.68  4.68    100%     0.2    162.2    171.8    195.9   1.10    35.9   38.8    77%     0.8d
+   4.00   172.7   1.73  4.80    100%     0.2    162.0    169.9    190.6   1.07    35.9   38.8    78%     0.8d
+
+  designs: array refills one night from empty on all but N days a year; battery covers 99 % of years
+      N     kWp   xR0    /hh     r E usable   E nom.   days   P kW P_ch kW  E_crit  cycles  spill  longest fail/yr
+      1   110.6  2.56   1.11  3.08    326.6    362.9   1.83   38.8     181    36.3     123    65%     1.7d     1.0
+      2    93.8  2.17   0.94  2.61    403.5    448.3   2.26   38.8     224    36.5     101    59%     1.9d     2.0
+      5    76.6  1.78   0.77  2.13    555.5    617.2   3.11   38.8     309    36.8      74    50%     2.9d     5.0  <- design
+     10    65.8  1.53   0.66  1.83    667.3    741.4   3.73   38.8     371    37.0      63    42%     4.9d    10.0
+     20    57.2  1.33   0.57  1.59    808.8    898.6   4.53   38.8     449    37.2      52    33%     8.9d    20.0
+
+  design (N = 5):
+    array    76.6 kWp (0.77 per household, 1.78 x R0), annual output / demand r = 2.13
+    battery  555.5 kWh usable +/- 33.8 (s.e.), 617.2 kWh nominal, 3.11 days of demand
+             discharging 38.8 kW, charging 309 kW (0.5 C)
+    critical load only would need 36.8 kWh usable; 74 cycles per year, spilled 50 % of PV
+
+Dodoma: testing the design on 50 new years
+  Dodoma test [1/5] life   104  E_req   418.8 kWh (crit   36.0)  P  35.6 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.32 | pass 1/1 (100.0 %)   453 s | 7.6 min done, ~30.2 min left
+  Dodoma test [2/5] life   105  E_req   498.8 kWh (crit   36.4)  P  35.6 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.19 | pass 2/2 (100.0 %)   454 s | 7.6 min done, ~11.3 min left
+  Dodoma test [3/5] life   102  E_req   239.1 kWh (crit   36.4)  P  35.5 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.61 | pass 3/3 (100.0 %)   454 s | 7.6 min done, ~5.1 min left
+  Dodoma test [4/5] life   103  E_req   332.2 kWh (crit   36.3)  P  38.4 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.46 | pass 4/4 (100.0 %)   455 s | 7.6 min done, ~1.9 min left
+  Dodoma test [5/5] life   101  E_req   400.3 kWh (crit   36.6)  P  35.4 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.35 | pass 5/5 (100.0 %)   455 s | 7.6 min done, ~0.0 min left
+  Dodoma test 5 lifetimes in 7.6 min
+  100.0 % of 50 new years with nothing unserved (expect 99.0 +/- 1.4 %), deferrable served 100.0 %
+Saved Results/SystemSizing_dodoma.mat (40 min)
+
+================================================================ MALMO
+Cached NASA data: Malmo (2005-2024)
+Malmo: generating 200 years of weather and demand (saved to C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Results\Bank_malmo.mat)
+  [  1/200] year generated in  76 s | 1.3 min, ~4.2 h left
+  [  2/200] year generated in  76 s | 1.3 min, ~2.1 h left
+  [  3/200] year generated in  76 s | 1.3 min, ~1.4 h left
+  [  4/200] year generated in  77 s | 1.3 min, ~1.1 h left
+  [  5/200] year generated in  77 s | 1.3 min, ~50.2 min left
+  [  6/200] year generated in  77 s | 1.3 min, ~41.7 min left
+  [  7/200] year generated in  77 s | 1.3 min, ~35.5 min left
+  [  8/200] year generated in  77 s | 1.3 min, ~30.9 min left
+  [  9/200] year generated in  77 s | 1.3 min, ~27.3 min left
+  [ 10/200] year generated in  77 s | 1.3 min, ~24.5 min left
+  [ 11/200] year generated in  80 s | 2.6 min, ~44.7 min left
+  [ 12/200] year generated in  80 s | 2.6 min, ~41.0 min left
+  [ 13/200] year generated in  80 s | 2.6 min, ~37.7 min left
+  [ 14/200] year generated in  80 s | 2.6 min, ~35.0 min left
+  [ 15/200] year generated in  81 s | 2.6 min, ~32.5 min left
+  [ 16/200] year generated in  81 s | 2.6 min, ~30.3 min left
+  [ 17/200] year generated in  81 s | 2.6 min, ~28.4 min left
+  [ 18/200] year generated in  81 s | 2.6 min, ~26.6 min left
+  [ 19/200] year generated in  81 s | 2.6 min, ~25.1 min left
+  [ 20/200] year generated in  81 s | 2.7 min, ~23.9 min left
+  [ 21/200] year generated in  79 s | 3.9 min, ~33.3 min left
+  [ 22/200] year generated in  79 s | 3.9 min, ~31.8 min left
+  [ 23/200] year generated in  79 s | 3.9 min, ~30.2 min left
+  [ 24/200] year generated in  79 s | 3.9 min, ~28.9 min left
+  [ 25/200] year generated in  79 s | 3.9 min, ~27.6 min left
+  [ 26/200] year generated in  79 s | 4.0 min, ~26.5 min left
+  [ 27/200] year generated in  80 s | 4.0 min, ~25.4 min left
+  [ 28/200] year generated in  80 s | 4.0 min, ~24.3 min left
+  [ 29/200] year generated in  80 s | 4.0 min, ~23.4 min left
+  [ 30/200] year generated in  80 s | 4.0 min, ~22.6 min left
+  [ 31/200] year generated in  73 s | 5.1 min, ~28.0 min left
+  [ 32/200] year generated in  73 s | 5.2 min, ~27.1 min left
+  [ 33/200] year generated in  74 s | 5.2 min, ~26.2 min left
+  [ 34/200] year generated in  74 s | 5.2 min, ~25.3 min left
+  [ 35/200] year generated in  74 s | 5.2 min, ~24.5 min left
+  [ 36/200] year generated in  74 s | 5.2 min, ~23.6 min left
+  [ 37/200] year generated in  74 s | 5.2 min, ~22.9 min left
+  [ 38/200] year generated in  74 s | 5.2 min, ~22.2 min left
+  [ 39/200] year generated in  74 s | 5.2 min, ~21.5 min left
+  [ 40/200] year generated in  74 s | 5.2 min, ~20.8 min left
+  [ 41/200] year generated in  77 s | 6.4 min, ~25.0 min left
+  [ 42/200] year generated in  77 s | 6.4 min, ~24.2 min left
+  [ 43/200] year generated in  77 s | 6.5 min, ~23.6 min left
+  [ 44/200] year generated in  77 s | 6.5 min, ~22.9 min left
+  [ 45/200] year generated in  77 s | 6.5 min, ~22.3 min left
+  [ 46/200] year generated in  78 s | 6.5 min, ~21.7 min left
+  [ 47/200] year generated in  77 s | 6.5 min, ~21.2 min left
+  [ 48/200] year generated in  78 s | 6.5 min, ~20.6 min left
+  [ 49/200] year generated in  78 s | 6.5 min, ~20.0 min left
+  [ 50/200] year generated in  78 s | 6.5 min, ~19.6 min left
+  [ 51/200] year generated in  71 s | 7.6 min, ~22.2 min left
+  [ 52/200] year generated in  71 s | 7.6 min, ~21.7 min left
+  [ 53/200] year generated in  71 s | 7.6 min, ~21.2 min left
+  [ 54/200] year generated in  72 s | 7.6 min, ~20.7 min left
+  [ 55/200] year generated in  71 s | 7.7 min, ~20.2 min left
+  [ 56/200] year generated in  72 s | 7.7 min, ~19.8 min left
+  [ 57/200] year generated in  72 s | 7.7 min, ~19.3 min left
+  [ 58/200] year generated in  72 s | 13.0 min, ~31.8 min left
+  [ 59/200] year generated in 394 s | 13.1 min, ~31.2 min left
+  [ 60/200] year generated in 394 s | 1.3 h, ~3.1 h left
+  [ 61/200] year generated in 4383 s | 1.3 h, ~3.1 h left
+  [ 62/200] year generated in 4385 s | 1.3 h, ~3.0 h left
+  [ 63/200] year generated in 4385 s | 1.3 h, ~2.9 h left
+  [ 64/200] year generated in 4389 s | 1.3 h, ~2.9 h left
+  [ 65/200] year generated in 4386 s | 1.3 h, ~2.8 h left
+  [ 66/200] year generated in 4389 s | 1.3 h, ~2.7 h left
+  [ 67/200] year generated in 4391 s | 1.3 h, ~2.7 h left
+  [ 68/200] year generated in 4391 s | 1.3 h, ~2.6 h left
+  [ 69/200] year generated in 4068 s | 1.3 h, ~2.6 h left
+  [ 70/200] year generated in 4068 s | 1.3 h, ~2.5 h left
+  [ 71/200] year generated in 125 s | 1.4 h, ~2.5 h left
+  [ 72/200] year generated in 126 s | 1.4 h, ~2.5 h left
+  [ 73/200] year generated in 126 s | 1.4 h, ~2.4 h left
+  [ 74/200] year generated in 126 s | 1.4 h, ~2.4 h left
+  [ 75/200] year generated in 126 s | 1.4 h, ~2.3 h left
+  [ 76/200] year generated in 126 s | 1.4 h, ~2.3 h left
+  [ 77/200] year generated in 126 s | 1.4 h, ~2.2 h left
+  [ 78/200] year generated in 126 s | 1.4 h, ~2.2 h left
+  [ 79/200] year generated in 126 s | 1.4 h, ~2.1 h left
+  [ 80/200] year generated in 126 s | 1.4 h, ~2.1 h left
+  [ 81/200] year generated in 113 s | 1.4 h, ~2.1 h left
+  [ 82/200] year generated in 113 s | 1.4 h, ~2.0 h left
+  [ 83/200] year generated in 114 s | 1.4 h, ~2.0 h left
+  [ 84/200] year generated in 114 s | 1.4 h, ~2.0 h left
+  [ 85/200] year generated in 118 s | 1.4 h, ~1.9 h left
+  [ 86/200] year generated in 115 s | 1.4 h, ~1.9 h left
+  [ 87/200] year generated in 114 s | 1.4 h, ~1.8 h left
+  [ 88/200] year generated in 116 s | 1.4 h, ~1.8 h left
+  [ 89/200] year generated in 115 s | 1.4 h, ~1.8 h left
+  [ 90/200] year generated in 117 s | 1.4 h, ~1.7 h left
+  [ 91/200] year generated in  96 s | 1.4 h, ~1.7 h left
+  [ 92/200] year generated in  96 s | 1.4 h, ~1.7 h left
+  [ 93/200] year generated in  96 s | 1.4 h, ~1.7 h left
+  [ 94/200] year generated in  97 s | 1.4 h, ~1.6 h left
+  [ 95/200] year generated in  98 s | 1.4 h, ~1.6 h left
+  [ 96/200] year generated in  98 s | 1.4 h, ~1.6 h left
+  [ 97/200] year generated in  98 s | 1.4 h, ~1.5 h left
+  [ 98/200] year generated in 100 s | 1.4 h, ~1.5 h left
+  [ 99/200] year generated in 101 s | 1.4 h, ~1.5 h left
+  [100/200] year generated in 100 s | 1.4 h, ~1.4 h left
+  [101/200] year generated in  97 s | 1.5 h, ~1.4 h left
+  [102/200] year generated in  96 s | 1.5 h, ~1.4 h left
+  [103/200] year generated in  97 s | 1.5 h, ~1.4 h left
+  [104/200] year generated in  97 s | 1.5 h, ~1.4 h left
+  [105/200] year generated in  97 s | 1.5 h, ~1.3 h left
+  [106/200] year generated in  97 s | 1.5 h, ~1.3 h left
+  [107/200] year generated in  96 s | 1.5 h, ~1.3 h left
+  [108/200] year generated in  96 s | 1.5 h, ~1.3 h left
+  [109/200] year generated in  96 s | 1.5 h, ~1.2 h left
+  [110/200] year generated in  96 s | 1.5 h, ~1.2 h left
+  [111/200] year generated in  82 s | 1.5 h, ~1.2 h left
+  [112/200] year generated in  81 s | 1.5 h, ~1.2 h left
+  [113/200] year generated in  81 s | 1.5 h, ~1.1 h left
+  [114/200] year generated in  81 s | 1.5 h, ~1.1 h left
+  [115/200] year generated in  80 s | 1.5 h, ~1.1 h left
+  [116/200] year generated in  80 s | 1.5 h, ~1.1 h left
+  [117/200] year generated in  79 s | 1.5 h, ~1.1 h left
+  [118/200] year generated in  79 s | 1.5 h, ~1.0 h left
+  [119/200] year generated in  79 s | 1.5 h, ~1.0 h left
+  [120/200] year generated in  79 s | 1.5 h, ~59.7 min left
+  [121/200] year generated in  77 s | 1.5 h, ~59.1 min left
+  [122/200] year generated in  77 s | 1.5 h, ~57.9 min left
+  [123/200] year generated in  77 s | 1.5 h, ~56.7 min left
+  [124/200] year generated in  77 s | 1.5 h, ~55.5 min left
+  [125/200] year generated in  77 s | 1.5 h, ~54.4 min left
+  [126/200] year generated in  77 s | 1.5 h, ~53.3 min left
+  [127/200] year generated in  76 s | 1.5 h, ~52.1 min left
+  [128/200] year generated in  77 s | 1.5 h, ~51.0 min left
+  [129/200] year generated in  77 s | 1.5 h, ~50.0 min left
+  [130/200] year generated in  77 s | 1.5 h, ~48.9 min left
+  [131/200] year generated in  74 s | 1.5 h, ~48.3 min left
+  [132/200] year generated in  73 s | 1.5 h, ~47.3 min left
+  [133/200] year generated in  74 s | 1.5 h, ~46.3 min left
+  [134/200] year generated in  74 s | 1.5 h, ~45.2 min left
+  [135/200] year generated in  73 s | 1.5 h, ~44.3 min left
+  [136/200] year generated in  74 s | 1.5 h, ~43.3 min left
+  [137/200] year generated in  74 s | 1.5 h, ~42.3 min left
+  [138/200] year generated in  74 s | 1.5 h, ~41.3 min left
+  [139/200] year generated in  74 s | 1.5 h, ~40.4 min left
+  [140/200] year generated in  74 s | 1.5 h, ~39.4 min left
+  [141/200] year generated in  72 s | 1.5 h, ~38.9 min left
+  [142/200] year generated in  73 s | 1.6 h, ~38.0 min left
+  [143/200] year generated in  73 s | 1.6 h, ~37.1 min left
+  [144/200] year generated in  72 s | 1.6 h, ~36.2 min left
+  [145/200] year generated in  72 s | 1.6 h, ~35.3 min left
+  [146/200] year generated in  73 s | 1.6 h, ~34.5 min left
+  [147/200] year generated in  73 s | 1.6 h, ~33.6 min left
+  [148/200] year generated in  72 s | 1.6 h, ~32.7 min left
+  [149/200] year generated in  73 s | 1.6 h, ~31.9 min left
+  [150/200] year generated in  74 s | 1.6 h, ~31.1 min left
+  [151/200] year generated in  72 s | 1.6 h, ~30.6 min left
+  [152/200] year generated in  72 s | 1.6 h, ~29.7 min left
+  [153/200] year generated in  73 s | 1.6 h, ~28.9 min left
+  [154/200] year generated in  73 s | 1.6 h, ~28.1 min left
+  [155/200] year generated in  73 s | 1.6 h, ~27.4 min left
+  [156/200] year generated in  73 s | 1.6 h, ~26.6 min left
+  [157/200] year generated in  73 s | 1.6 h, ~25.9 min left
+  [158/200] year generated in  74 s | 1.6 h, ~25.1 min left
+  [159/200] year generated in  73 s | 1.6 h, ~24.4 min left
+  [160/200] year generated in  74 s | 1.6 h, ~23.6 min left
+  [161/200] year generated in  74 s | 1.6 h, ~23.1 min left
+  [162/200] year generated in  75 s | 1.6 h, ~22.4 min left
+  [163/200] year generated in  75 s | 1.6 h, ~21.7 min left
+  [164/200] year generated in  75 s | 1.6 h, ~21.0 min left
+  [165/200] year generated in  75 s | 1.6 h, ~20.3 min left
+  [166/200] year generated in  76 s | 1.6 h, ~19.6 min left
+  [167/200] year generated in  76 s | 1.6 h, ~18.9 min left
+  [168/200] year generated in  75 s | 1.6 h, ~18.2 min left
+  [169/200] year generated in  76 s | 1.6 h, ~17.6 min left
+  [170/200] year generated in  76 s | 1.6 h, ~16.9 min left
+  [171/200] year generated in  76 s | 1.6 h, ~16.4 min left
+  [172/200] year generated in  75 s | 1.6 h, ~15.7 min left
+  [173/200] year generated in  75 s | 1.6 h, ~15.1 min left
+  [174/200] year generated in  75 s | 1.6 h, ~14.5 min left
+  [175/200] year generated in  74 s | 1.6 h, ~13.8 min left
+  [176/200] year generated in  75 s | 1.6 h, ~13.2 min left
+  [177/200] year generated in  75 s | 1.6 h, ~12.6 min left
+  [178/200] year generated in  75 s | 1.6 h, ~12.0 min left
+  [179/200] year generated in  74 s | 1.6 h, ~11.4 min left
+  [180/200] year generated in  75 s | 1.6 h, ~10.8 min left
+  [181/200] year generated in  75 s | 1.6 h, ~10.3 min left
+  [182/200] year generated in  75 s | 1.6 h, ~9.7 min left
+  [183/200] year generated in  75 s | 1.6 h, ~9.1 min left
+  [184/200] year generated in  75 s | 1.6 h, ~8.5 min left
+  [185/200] year generated in  75 s | 1.6 h, ~8.0 min left
+  [186/200] year generated in  76 s | 1.6 h, ~7.4 min left
+  [187/200] year generated in  76 s | 1.6 h, ~6.8 min left
+  [188/200] year generated in  77 s | 1.6 h, ~6.3 min left
+  [189/200] year generated in  78 s | 1.6 h, ~5.7 min left
+  [190/200] year generated in  78 s | 1.6 h, ~5.2 min left
+  [191/200] year generated in 115 s | 1.7 h, ~4.7 min left
+  [192/200] year generated in 115 s | 1.7 h, ~4.2 min left
+  [193/200] year generated in 116 s | 1.7 h, ~3.6 min left
+  [194/200] year generated in 116 s | 1.7 h, ~3.1 min left
+  [195/200] year generated in 116 s | 1.7 h, ~2.6 min left
+  [196/200] year generated in 114 s | 1.7 h, ~2.0 min left
+  [197/200] year generated in 114 s | 1.7 h, ~1.5 min left
+  [198/200] year generated in 114 s | 1.7 h, ~1.0 min left
+  [199/200] year generated in 112 s | 1.7 h, ~0.5 min left
+  [200/200] year generated in 113 s | 1.7 h, ~0.0 min left
+Malmo: month balance ...
+  R0 = 656.0 kWp, every month balances in 99 % of years from 849.2 kWp, R_s = 26.37
+Malmo: curve over 31 arrays (656.0-2623.8 kWp) ...
+  [ 1/31]   656.0 kWp  E99   1925.1 kWh  failing cycles   34.4 per year   0.3 min
+  [ 2/31]   721.6 kWp  E99   1463.9 kWh  failing cycles   28.6 per year   0.7 min
+  [ 3/31]   787.1 kWp  E99   1112.5 kWh  failing cycles   24.2 per year   1.1 min
+  [ 4/31]   852.7 kWp  E99    904.0 kWh  failing cycles   20.6 per year   1.5 min
+  [ 5/31]   918.3 kWp  E99    755.1 kWh  failing cycles   17.6 per year   1.7 min
+  [ 6/31]   983.9 kWp  E99    668.9 kWh  failing cycles   15.0 per year   1.9 min
+  [ 7/31]  1049.5 kWp  E99    606.2 kWh  failing cycles   12.6 per year   2.1 min
+  [ 8/31]  1115.1 kWp  E99    560.7 kWh  failing cycles   10.8 per year   2.4 min
+  [ 9/31]  1180.7 kWp  E99    534.8 kWh  failing cycles    9.1 per year   2.7 min
+  [10/31]  1246.3 kWp  E99    503.2 kWh  failing cycles    7.7 per year   3.0 min
+  [11/31]  1311.9 kWp  E99    465.7 kWh  failing cycles    6.5 per year   3.3 min
+  [12/31]  1377.5 kWp  E99    438.2 kWh  failing cycles    5.6 per year   3.5 min
+  [13/31]  1443.1 kWp  E99    417.0 kWh  failing cycles    4.8 per year   3.8 min
+  [14/31]  1508.7 kWp  E99    395.8 kWh  failing cycles    4.1 per year   4.1 min
+  [15/31]  1574.3 kWp  E99    374.7 kWh  failing cycles    3.6 per year   4.4 min
+  [16/31]  1639.9 kWp  E99    358.4 kWh  failing cycles    3.1 per year   4.7 min
+  [17/31]  1705.5 kWp  E99    346.3 kWh  failing cycles    2.7 per year   5.0 min
+  [18/31]  1771.1 kWp  E99    334.3 kWh  failing cycles    2.3 per year   5.2 min
+  [19/31]  1836.7 kWp  E99    322.2 kWh  failing cycles    1.9 per year   5.5 min
+  [20/31]  1902.3 kWp  E99    310.1 kWh  failing cycles    1.6 per year   5.8 min
+  [21/31]  1967.9 kWp  E99    298.0 kWh  failing cycles    1.4 per year   6.2 min
+  [22/31]  2033.5 kWp  E99    286.3 kWh  failing cycles    1.2 per year   6.6 min
+  [23/31]  2099.1 kWp  E99    277.2 kWh  failing cycles    1.1 per year   6.9 min
+  [24/31]  2164.7 kWp  E99    268.4 kWh  failing cycles    0.9 per year   7.3 min
+  [25/31]  2230.2 kWp  E99    262.5 kWh  failing cycles    0.8 per year   7.7 min
+  [26/31]  2295.8 kWp  E99    256.7 kWh  failing cycles    0.8 per year   8.0 min
+  [27/31]  2361.4 kWp  E99    250.9 kWh  failing cycles    0.7 per year   8.1 min
+  [28/31]  2427.0 kWp  E99    245.1 kWh  failing cycles    0.6 per year   8.2 min
+  [29/31]  2492.6 kWp  E99    239.3 kWh  failing cycles    0.5 per year   8.3 min
+  [30/31]  2558.2 kWp  E99    233.5 kWh  failing cycles    0.5 per year   8.5 min
+  [31/31]  2623.8 kWp  E99    225.6 kWh  failing cycles    0.4 per year   8.6 min
+Malmo: design for N = [1 2 5 10 20] failing cycles per year ...
+  N =    1:  2144.2 kWp (3.27 x R0)  battery   276.4 kWh usable, charging limit 154 kW, 3 passes
+  N =    2:  1822.3 kWp (2.78 x R0)  battery   327.8 kWh usable, charging limit 182 kW, 3 passes
+  N =    5:  1424.7 kWp (2.17 x R0)  battery   422.9 kWh usable, charging limit 235 kW, 2 passes
+  N =   10:  1145.9 kWp (1.75 x R0)  battery   548.5 kWh usable, charging limit 305 kW, 2 passes
+  N =   20:   865.0 kWp (1.32 x R0)  battery   866.2 kWh usable, charging limit 481 kW, 2 passes
+
+Malmo, 100 households, demand 145.4 kWh/day (critical 48.1), 200 years, R_s = 26.37
+  R0 = 656.0 kWp (worst month of the mean year); every month balances in 99 % of years from 849.2 kWp
+
+  curve: battery covering a share of years (usable kWh), unlimited charging power
+    xR0     kWp    /hh     r  months fail/yr     E90%     E95%     E99%   days  E_crit   P kW  spill  longest
+   1.00   656.0   6.56 11.34     49%    34.4   1428.9   1556.2   1925.1  13.24    80.7   32.1    91%    32.8d
+   1.10   721.6   7.22 12.47     82%    28.6   1058.5   1156.8   1463.9  10.07    72.1   32.1    91%    19.9d
+   1.20   787.1   7.87 13.61     96%    24.2    833.6    890.7   1112.5   7.65    66.0   32.1    92%    12.9d
+   1.30   852.7   8.53 14.74     99%    20.6    664.2    746.7    904.0   6.22    62.4   32.1    93%     8.9d
+   1.40   918.3   9.18 15.87    100%    17.6    561.7    635.9    755.1   5.19    57.8   32.1    93%     6.9d
+   1.50   983.9   9.84 17.01    100%    15.0    505.0    573.6    668.9   4.60    54.1   32.1    94%     5.9d
+   1.60  1049.5  10.50 18.14    100%    12.6    457.0    520.7    606.2   4.17    50.9   32.1    94%     4.9d
+   1.70  1115.1  11.15 19.27    100%    10.8    414.0    487.0    560.7   3.86    50.4   32.1    94%     4.0d
+   1.80  1180.7  11.81 20.41    100%     9.1    373.8    453.2    534.8   3.68    50.4   32.1    95%     3.9d
+   1.90  1246.3  12.46 21.54    100%     7.7    353.3    430.4    503.2   3.46    50.3   32.1    95%     3.8d
+   2.00  1311.9  13.12 22.68    100%     6.5    340.2    401.0    465.7   3.20    50.3   32.1    95%     2.9d
+   2.10  1377.5  13.78 23.81    100%     5.6    323.9    379.7    438.2   3.01    50.3   32.1    96%     2.9d
+   2.20  1443.1  14.43 24.94    100%     4.8    308.7    360.7    417.0   2.87    50.3   32.1    96%     2.9d
+   2.30  1508.7  15.09 26.08    100%     4.1    297.3    345.5    395.8   2.72    50.2   32.1    96%     2.0d
+   2.40  1574.3  15.74 27.21    100%     3.6    288.0    321.6    374.7   2.58    50.2   32.1    96%     1.9d
+   2.50  1639.9  16.40 28.34    100%     3.1    271.0    303.4    358.4   2.46    50.2   32.1    96%     1.9d
+   2.60  1705.5  17.05 29.48    100%     2.7    259.8    284.3    346.3   2.38    50.2   32.1    96%     1.9d
+   2.70  1771.1  17.71 30.61    100%     2.3    254.2    276.6    334.3   2.30    50.1   32.1    97%     1.9d
+   2.80  1836.7  18.37 31.75    100%     1.9    244.8    271.0    322.2   2.22    50.1   32.1    97%     1.9d
+   2.90  1902.3  19.02 32.88    100%     1.6    239.3    264.8    310.1   2.13    50.1   32.1    97%     1.9d
+   3.00  1967.9  19.68 34.01    100%     1.4    234.1    256.2    298.0   2.05    50.1   32.1    97%     1.9d
+   3.10  2033.5  20.33 35.15    100%     1.2    229.1    247.7    286.3   1.97    50.1   32.1    97%     1.8d
+   3.20  2099.1  20.99 36.28    100%     1.1    224.0    241.5    277.2   1.91    50.0   32.1    97%     1.8d
+   3.30  2164.7  21.65 37.42    100%     0.9    217.0    235.1    268.4   1.85    50.0   32.1    97%     1.8d
+   3.40  2230.2  22.30 38.55    100%     0.8    212.6    227.7    262.5   1.81    50.0   32.1    97%     1.8d
+   3.50  2295.8  22.96 39.68    100%     0.8    207.7    219.1    256.7   1.77    50.0   32.1    97%     1.8d
+   3.60  2361.4  23.61 40.82    100%     0.7    202.9    212.0    250.9   1.73    49.9   32.1    97%     1.8d
+   3.70  2427.0  24.27 41.95    100%     0.6    198.1    207.2    245.1   1.69    49.9   32.1    97%     1.0d
+   3.80  2492.6  24.93 43.08    100%     0.5    194.4    202.4    239.3   1.65    49.9   32.1    98%     1.0d
+   3.90  2558.2  25.58 44.22    100%     0.5    192.8    198.9    233.5   1.61    49.9   32.1    98%     0.9d
+   4.00  2623.8  26.24 45.35    100%     0.4    190.3    198.0    225.6   1.55    49.8   32.1    98%     0.9d
+
+  designs: array refills one night from empty on all but N days a year; battery covers 99 % of years
+      N     kWp   xR0    /hh     r E usable   E nom.   days   P kW P_ch kW  E_crit  cycles  spill  longest fail/yr
+      1  2144.2  3.27  21.44 37.06    276.4    307.2   1.90   32.1     154    50.0     111    97%     1.8d     1.2
+      2  1822.3  2.78  18.22 31.50    327.8    364.3   2.25   32.1     182    50.1      94    97%     1.9d     2.1
+      5  1424.7  2.17  14.25 24.62    422.9    469.9   2.91   32.1     235    50.3      73    96%     2.9d     5.0  <- design
+     10  1145.9  1.75  11.46 19.81    548.5    609.5   3.77   32.1     305    50.4      57    95%     3.9d    10.0
+     20   865.0  1.32   8.65 14.95    866.2    962.4   5.96   32.1     481    61.7      36    93%     8.9d    20.0
+
+  design (N = 5):
+    array    1424.7 kWp (14.25 per household, 2.17 x R0), annual output / demand r = 24.62
+    battery  422.9 kWh usable +/- 25.8 (s.e.), 469.9 kWh nominal, 2.91 days of demand
+             discharging 32.1 kW, charging 235 kW (0.5 C)
+    critical load only would need 50.3 kWh usable; 73 cycles per year, spilled 96 % of PV
+
+Malmo: testing the design on 50 new years
+  Malmo test [1/5] life   103  E_req   271.7 kWh (crit   49.7)  P  33.3 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.42 | pass 1/1 (100.0 %)   498 s | 8.3 min done, ~33.3 min left
+  Malmo test [2/5] life   101  E_req   347.8 kWh (crit   49.6)  P  30.5 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.26 | pass 2/2 (100.0 %)   499 s | 8.3 min done, ~12.5 min left
+  Malmo test [3/5] life   105  E_req   445.8 kWh (crit   50.0)  P  29.4 kW  FAIL  unserved crit   8.63 kWh, deferrable served 100.0 %, min SOC 0.10 | pass 2/3 (66.7 %)   499 s | 8.3 min done, ~5.6 min left
+  Malmo test [4/5] life   104  E_req   317.0 kWh (crit   49.5)  P  30.6 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.33 | pass 3/4 (75.0 %)   499 s | 8.3 min done, ~2.1 min left
+  Malmo test [5/5] life   102  E_req   321.3 kWh (crit   49.4)  P  31.7 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.32 | pass 4/5 (80.0 %)   500 s | 8.3 min done, ~0.0 min left
+  Malmo test 5 lifetimes in 8.3 min
+  96.0 % of 50 new years with nothing unserved (expect 99.0 +/- 1.4 %), deferrable served 100.0 %
+Saved Results/SystemSizing_malmo.mat (121 min)
+
+================================================================ SUMMARY
+array refills a night on all but N days a year, battery covers 99 % of years (empirical), 100 households
+finished 03-Oct-2026 13:05:13 after 2.7 h
+  Dodoma   N = 5:    76.6 kWp (1.78 x R0, 0.77/hh)    555.5 kWh usable (3.11 days)   38.8 kW  critical  36.8 kWh  test 100.0 %
+  Malmo    N = 5:  1424.7 kWp (2.17 x R0, 14.25/hh)    422.9 kWh usable (2.91 days)   32.1 kW  critical  50.3 kWh  test  96.0 %
+validate_system started 07-Oct-2026 11:15:35
+
+================================================================ MADZIVAZIDO
+Querying NASA POWER for madzivazido (can take a minute)...
+  7305 days retrieved and cached.
+madzivazido: generating 200 years of weather and demand (saved to C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Results\Bank_madzivazido.mat)
+Starting parallel pool (parpool) using the 'Processes' profile ...
+07-Oct-2026 11:16:59: Job Running. Waiting for parallel pool workers to connect ...
+Connected to parallel pool with 12 workers.
+  [  1/200] year generated in 228 s | 5.3 min, ~17.7 h left
+  [  2/200] year generated in 229 s | 5.3 min, ~8.8 h left
+  [  3/200] year generated in 229 s | 5.3 min, ~5.8 h left
+  [  4/200] year generated in 229 s | 5.3 min, ~4.4 h left
+  [  5/200] year generated in 230 s | 5.3 min, ~3.5 h left
+  [  6/200] year generated in 230 s | 5.4 min, ~2.9 h left
+  [  7/200] year generated in 230 s | 5.4 min, ~2.5 h left
+  [  8/200] year generated in 231 s | 5.4 min, ~2.2 h left
+  [  9/200] year generated in 231 s | 5.4 min, ~1.9 h left
+  [ 10/200] year generated in 231 s | 5.4 min, ~1.7 h left
+  [ 11/200] year generated in 254 s | 9.6 min, ~2.7 h left
+  [ 12/200] year generated in 255 s | 9.6 min, ~2.5 h left
+  [ 13/200] year generated in 254 s | 9.6 min, ~2.3 h left
+  [ 14/200] year generated in 255 s | 9.6 min, ~2.1 h left
+  [ 15/200] year generated in 255 s | 9.6 min, ~2.0 h left
+  [ 16/200] year generated in 254 s | 9.6 min, ~1.8 h left
+  [ 17/200] year generated in 254 s | 9.6 min, ~1.7 h left
+  [ 18/200] year generated in 255 s | 9.6 min, ~1.6 h left
+  [ 19/200] year generated in 253 s | 9.6 min, ~1.5 h left
+  [ 20/200] year generated in 254 s | 9.6 min, ~1.4 h left
+  [ 21/200] year generated in 257 s | 13.8 min, ~2.0 h left
+  [ 22/200] year generated in 256 s | 13.9 min, ~1.9 h left
+  [ 23/200] year generated in 256 s | 13.9 min, ~1.8 h left
+  [ 24/200] year generated in 257 s | 13.9 min, ~1.7 h left
+  [ 25/200] year generated in 258 s | 13.9 min, ~1.6 h left
+  [ 26/200] year generated in 258 s | 13.9 min, ~1.6 h left
+  [ 27/200] year generated in 258 s | 13.9 min, ~1.5 h left
+  [ 28/200] year generated in 259 s | 13.9 min, ~1.4 h left
+  [ 29/200] year generated in 258 s | 13.9 min, ~1.4 h left
+  [ 30/200] year generated in 259 s | 13.9 min, ~1.3 h left
+  [ 31/200] year generated in 253 s | 18.1 min, ~1.6 h left
+  [ 32/200] year generated in 253 s | 18.1 min, ~1.6 h left
+  [ 33/200] year generated in 253 s | 18.1 min, ~1.5 h left
+  [ 34/200] year generated in 253 s | 18.1 min, ~1.5 h left
+  [ 35/200] year generated in 253 s | 18.1 min, ~1.4 h left
+  [ 36/200] year generated in 252 s | 18.1 min, ~1.4 h left
+  [ 37/200] year generated in 253 s | 18.1 min, ~1.3 h left
+  [ 38/200] year generated in 253 s | 18.1 min, ~1.3 h left
+  [ 39/200] year generated in 253 s | 18.1 min, ~1.2 h left
+  [ 40/200] year generated in 253 s | 18.1 min, ~1.2 h left
+  [ 41/200] year generated in 267 s | 22.5 min, ~1.5 h left
+  [ 42/200] year generated in 268 s | 22.6 min, ~1.4 h left
+  [ 43/200] year generated in 267 s | 22.6 min, ~1.4 h left
+  [ 44/200] year generated in 268 s | 22.6 min, ~1.3 h left
+  [ 45/200] year generated in 269 s | 22.6 min, ~1.3 h left
+  [ 46/200] year generated in 269 s | 22.6 min, ~1.3 h left
+  [ 47/200] year generated in 269 s | 22.6 min, ~1.2 h left
+  [ 48/200] year generated in 269 s | 22.6 min, ~1.2 h left
+  [ 49/200] year generated in 269 s | 22.6 min, ~1.2 h left
+  [ 50/200] year generated in 270 s | 22.6 min, ~1.1 h left
+  [ 51/200] year generated in 396 s | 29.1 min, ~1.4 h left
+  [ 52/200] year generated in 398 s | 29.2 min, ~1.4 h left
+  [ 53/200] year generated in 399 s | 29.2 min, ~1.3 h left
+  [ 54/200] year generated in 400 s | 29.3 min, ~1.3 h left
+  [ 55/200] year generated in 403 s | 29.3 min, ~1.3 h left
+  [ 56/200] year generated in 403 s | 29.3 min, ~1.3 h left
+  [ 57/200] year generated in 404 s | 29.3 min, ~1.2 h left
+  [ 58/200] year generated in 403 s | 29.3 min, ~1.2 h left
+  [ 59/200] year generated in 404 s | 29.3 min, ~1.2 h left
+  [ 60/200] year generated in 403 s | 29.4 min, ~1.1 h left
+validate_system started 07-Oct-2026 15:03:55
+
+================================================================ DODOMA
+Cached NASA data: Dodoma (2005-2024)
+Dodoma: generating 200 years of weather and demand (saved to C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Results\Bank_dodoma.mat)
+{Operation terminated by user during <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.Settings>iBuildSchedulerComponentCollection', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m', 776)" style="font-weight:bold">parallel.Settings>iBuildSchedulerComponentCollection</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m',776,0)">line 776</a>)
+
+
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.Settings>iBuildCollectionsFromSettings', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m', 971)" style="font-weight:bold">parallel.Settings>iBuildCollectionsFromSettings</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m',971,0)">line 971</a>)
+scCollection   = iBuildSchedulerComponentCollection( ...
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.Settings/buildProperties', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m', 628)" style="font-weight:bold">parallel.Settings/buildProperties</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m',628,0)">line 628</a>)
+                        [profCollection, scCollection, pcCollection] = iBuildCollectionsFromSettings();
+                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.Settings', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m', 336)" style="font-weight:bold">parallel.Settings</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m',336,0)">line 336</a>)
+                    obj.buildProperties();
+                    ^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.parpool.shouldAutoCreate', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+parpool\shouldAutoCreate.m', 31)" style="font-weight:bold">parallel.internal.parpool.shouldAutoCreate</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+parpool\shouldAutoCreate.m',31,0)">line 31</a>)
+    ps = parallel.Settings;
+         ^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.parpool.getOrCreateCurrentPool', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+parpool\getOrCreateCurrentPool.m', 8)" style="font-weight:bold">parallel.internal.parpool.getOrCreateCurrentPool</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+parpool\getOrCreateCurrentPool.m',8,0)">line 8</a>)
+if parallel.internal.parpool.shouldAutoCreate(pool)
+   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.pool.PoolArrayManager.getOrAutoCreateWithCleanup', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+pool\PoolArrayManager.m', 44)" style="font-weight:bold">parallel.internal.pool.PoolArrayManager.getOrAutoCreateWithCleanup</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+pool\PoolArrayManager.m',44,0)">line 44</a>)
+            [cleanPool, wasCreated] = parallel.internal.parpool.getOrCreateCurrentPool(varargin{:});
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('pctTryCreatePoolIfNecessary', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\parallel\pctTryCreatePoolIfNecessary.m', 28)" style="font-weight:bold">pctTryCreatePoolIfNecessary</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\parallel\pctTryCreatePoolIfNecessary.m',28,0)">line 28</a>)
+    pool = parallel.internal.pool.PoolArrayManager.getOrAutoCreateWithCleanup();
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel_function', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\lang\parallel_function.m', 419)" style="font-weight:bold">parallel_function</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\lang\parallel_function.m',419,0)">line 419</a>)
+    [isPoolRunning, pool] = pctTryCreatePoolIfNecessary();
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('size_system>get_bank', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\System\lib\size_system.m', 171)" style="font-weight:bold">size_system>get_bank</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\System\lib\size_system.m',171,0)">line 171</a>)
+    parfor (y = 1:ny, S.n_workers)
+    ^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('size_system', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\System\lib\size_system.m', 61)" style="font-weight:bold">size_system</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\System\lib\size_system.m',61,0)">line 61</a>)
+B = get_bank(C, S, cfg0);
+    ^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('validate_system', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\System\validate_system.m', 54)" style="font-weight:bold">validate_system</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\System\validate_system.m',54,0)">line 54</a>)
+        Z = size_system(C, Ss);
+            ^^^^^^^^^^^^^^^^^^
+} 
+validate_system
+validate_system started 07-Oct-2026 15:03:59
+
+================================================================ DODOMA
+Cached NASA data: Dodoma (2005-2024)
+Dodoma: generating 200 years of weather and demand (saved to C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Results\Bank_dodoma.mat)
+{Operation terminated by user during <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.customattr.GetSetImpl.getImpl', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+customattr\GetSetImpl.m', 125)" style="font-weight:bold">parallel.internal.customattr.GetSetImpl.getImpl</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+customattr\GetSetImpl.m',125,0)">line 125</a>)
+
+
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.settings.CustomSettingsGetSet/get', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+settings\CustomSettingsGetSet.m', 37)" style="font-weight:bold">parallel.internal.settings.CustomSettingsGetSet/get</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+settings\CustomSettingsGetSet.m',37,0)">line 37</a>)
+                        vcell{i} = parallel.internal.customattr.GetSetImpl.getImpl(objOrObjs(i), varargin{:});
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.settings.NamedNode/get.Name', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+settings\NamedNode.m', 112)" style="font-weight:bold">parallel.internal.settings.NamedNode/get.Name</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+settings\NamedNode.m',112,0)">line 112</a>)
+            name = obj.get(parallel.internal.settings.NamedNode.AliasKeyName);
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.settings.NamedNodesCollection/get.CachedNodeNames', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+settings\NamedNodesCollection.m', 33)" style="font-weight:bold">parallel.internal.settings.NamedNodesCollection/get.CachedNodeNames</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+settings\NamedNodesCollection.m',33,0)">line 33</a>)
+            names = {obj.CachedNodes.Name};
+                     ^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.settings.NamedNodesCollection/getAll', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+settings\NamedNodesCollection.m', 67)" style="font-weight:bold">parallel.internal.settings.NamedNodesCollection/getAll</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+settings\NamedNodesCollection.m',67,0)">line 67</a>)
+                [~, sortOrder] = sort(lower(obj.CachedNodeNames));
+                                            ^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.settings.NamedNodesCollection/getAllNames', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+settings\NamedNodesCollection.m', 126)" style="font-weight:bold">parallel.internal.settings.NamedNodesCollection/getAllNames</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+settings\NamedNodesCollection.m',126,0)">line 126</a>)
+            nodes = obj.getAll();
+                    ^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.Settings>iReplaceBadDefaultProfile', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m', 701)" style="font-weight:bold">parallel.Settings>iReplaceBadDefaultProfile</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m',701,0)">line 701</a>)
+allProfileNames = profilesCollection.getAllNames();
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.Settings/hGetProperty', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m', 151)" style="font-weight:bold">parallel.Settings/hGetProperty</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m',151,0)">line 151</a>)
+            [values(isDefaultProfileIdx), setUserDefaultToFactoryDefaultProfile] = iReplaceBadDefaultProfile( ...
+                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.Settings/buildProperties', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m', 652)" style="font-weight:bold">parallel.Settings/buildProperties</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m',652,0)">line 652</a>)
+            obj.setDefaultProfileObjectAndListeners(obj.DefaultProfile);
+                                                    ^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.Settings', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m', 336)" style="font-weight:bold">parallel.Settings</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\@Settings\Settings.m',336,0)">line 336</a>)
+                    obj.buildProperties();
+                    ^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.parpool.shouldAutoCreate', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+parpool\shouldAutoCreate.m', 31)" style="font-weight:bold">parallel.internal.parpool.shouldAutoCreate</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+parpool\shouldAutoCreate.m',31,0)">line 31</a>)
+    ps = parallel.Settings;
+         ^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.parpool.getOrCreateCurrentPool', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+parpool\getOrCreateCurrentPool.m', 8)" style="font-weight:bold">parallel.internal.parpool.getOrCreateCurrentPool</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+parpool\getOrCreateCurrentPool.m',8,0)">line 8</a>)
+if parallel.internal.parpool.shouldAutoCreate(pool)
+   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.pool.PoolArrayManager.getOrAutoCreateWithCleanup', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+pool\PoolArrayManager.m', 44)" style="font-weight:bold">parallel.internal.pool.PoolArrayManager.getOrAutoCreateWithCleanup</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\cluster\+parallel\+internal\+pool\PoolArrayManager.m',44,0)">line 44</a>)
+            [cleanPool, wasCreated] = parallel.internal.parpool.getOrCreateCurrentPool(varargin{:});
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('pctTryCreatePoolIfNecessary', 'C:\Program Files\MATLAB\R2024b\toolbox\parallel\parallel\pctTryCreatePoolIfNecessary.m', 28)" style="font-weight:bold">pctTryCreatePoolIfNecessary</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\parallel\parallel\pctTryCreatePoolIfNecessary.m',28,0)">line 28</a>)
+    pool = parallel.internal.pool.PoolArrayManager.getOrAutoCreateWithCleanup();
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel_function', 'C:\Program Files\MATLAB\R2024b\toolbox\matlab\lang\parallel_function.m', 419)" style="font-weight:bold">parallel_function</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\lang\parallel_function.m',419,0)">line 419</a>)
+    [isPoolRunning, pool] = pctTryCreatePoolIfNecessary();
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('size_system>get_bank', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\System\lib\size_system.m', 171)" style="font-weight:bold">size_system>get_bank</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\System\lib\size_system.m',171,0)">line 171</a>)
+    parfor (y = 1:ny, S.n_workers)
+    ^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('size_system', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\System\lib\size_system.m', 61)" style="font-weight:bold">size_system</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\System\lib\size_system.m',61,0)">line 61</a>)
+B = get_bank(C, S, cfg0);
+    ^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('validate_system', 'C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\System\validate_system.m', 54)" style="font-weight:bold">validate_system</a> (<a href="matlab: opentoline('C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\System\validate_system.m',54,0)">line 54</a>)
+        Z = size_system(C, Ss);
+            ^^^^^^^^^^^^^^^^^^
+} 
+Starting parallel pool (parpool) using the 'Processes' profile ...
+07-Oct-2026 15:05:13: Job Queued. Waiting for parallel pool job with ID 2 to start ...
+Connected to parallel pool with 12 workers.
+validate_system
+validate_system started 07-Oct-2026 15:05:46
+
+================================================================ DODOMA
+Cached NASA data: Dodoma (2005-2024)
+Dodoma: generating 200 years of weather and demand (saved to C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Results\Bank_dodoma.mat)
+  [  1/200] year generated in  11 s | 0.2 min, ~44.2 min left
+  [  2/200] year generated in  11 s | 0.2 min, ~22.1 min left
+  [  3/200] year generated in  11 s | 0.2 min, ~14.7 min left
+  [  4/200] year generated in  11 s | 0.2 min, ~11.0 min left
+  [  5/200] year generated in  11 s | 0.2 min, ~8.8 min left
+  [  6/200] year generated in  11 s | 0.2 min, ~7.3 min left
+  [  7/200] year generated in  11 s | 0.2 min, ~6.2 min left
+  [  8/200] year generated in  11 s | 0.2 min, ~5.4 min left
+  [  9/200] year generated in  11 s | 0.2 min, ~4.8 min left
+  [ 10/200] year generated in  11 s | 0.3 min, ~4.8 min left
+  [ 11/200] year generated in   9 s | 0.4 min, ~6.7 min left
+  [ 12/200] year generated in  10 s | 0.4 min, ~6.1 min left
+  [ 13/200] year generated in  10 s | 0.4 min, ~5.9 min left
+  [ 14/200] year generated in  10 s | 0.4 min, ~5.4 min left
+  [ 15/200] year generated in  11 s | 0.4 min, ~5.1 min left
+  [ 16/200] year generated in  11 s | 0.4 min, ~4.7 min left
+  [ 17/200] year generated in  11 s | 0.4 min, ~4.6 min left
+  [ 18/200] year generated in  11 s | 0.4 min, ~4.3 min left
+  [ 19/200] year generated in  11 s | 0.4 min, ~4.1 min left
+  [ 20/200] year generated in  13 s | 0.4 min, ~4.0 min left
+  [ 21/200] year generated in  10 s | 0.6 min, ~4.8 min left
+  [ 22/200] year generated in   9 s | 0.6 min, ~4.5 min left
+  [ 23/200] year generated in   8 s | 0.6 min, ~4.3 min left
+  [ 24/200] year generated in  10 s | 0.6 min, ~4.1 min left
+  [ 25/200] year generated in  10 s | 0.6 min, ~4.1 min left
+  [ 26/200] year generated in  10 s | 0.6 min, ~4.0 min left
+  [ 27/200] year generated in  11 s | 0.6 min, ~3.8 min left
+  [ 28/200] year generated in  10 s | 0.6 min, ~3.7 min left
+  [ 29/200] year generated in  12 s | 0.6 min, ~3.6 min left
+  [ 30/200] year generated in  11 s | 0.6 min, ~3.6 min left
+  [ 31/200] year generated in   6 s | 0.7 min, ~3.6 min left
+  [ 32/200] year generated in   6 s | 0.7 min, ~3.5 min left
+  [ 33/200] year generated in   7 s | 0.7 min, ~3.4 min left
+  [ 34/200] year generated in   7 s | 0.7 min, ~3.3 min left
+  [ 35/200] year generated in   6 s | 0.7 min, ~3.2 min left
+  [ 36/200] year generated in   6 s | 0.7 min, ~3.2 min left
+  [ 37/200] year generated in   6 s | 0.7 min, ~3.1 min left
+  [ 38/200] year generated in   6 s | 0.7 min, ~3.0 min left
+  [ 39/200] year generated in   6 s | 0.7 min, ~2.9 min left
+  [ 40/200] year generated in   6 s | 0.7 min, ~2.9 min left
+  [ 41/200] year generated in   7 s | 0.8 min, ~3.0 min left
+  [ 42/200] year generated in   6 s | 0.8 min, ~2.9 min left
+  [ 43/200] year generated in   6 s | 0.8 min, ~2.9 min left
+  [ 44/200] year generated in   6 s | 0.8 min, ~2.8 min left
+  [ 45/200] year generated in   6 s | 0.8 min, ~2.7 min left
+  [ 46/200] year generated in   6 s | 0.8 min, ~2.7 min left
+  [ 47/200] year generated in   6 s | 0.8 min, ~2.6 min left
+  [ 48/200] year generated in   6 s | 0.8 min, ~2.5 min left
+  [ 49/200] year generated in   6 s | 0.8 min, ~2.5 min left
+  [ 50/200] year generated in   6 s | 0.8 min, ~2.5 min left
+  [ 51/200] year generated in   5 s | 0.9 min, ~2.5 min left
+  [ 52/200] year generated in   6 s | 0.9 min, ~2.5 min left
+  [ 53/200] year generated in   5 s | 0.9 min, ~2.4 min left
+  [ 54/200] year generated in   5 s | 0.9 min, ~2.4 min left
+  [ 55/200] year generated in   5 s | 0.9 min, ~2.3 min left
+  [ 56/200] year generated in   5 s | 0.9 min, ~2.3 min left
+  [ 57/200] year generated in   5 s | 0.9 min, ~2.2 min left
+  [ 58/200] year generated in   5 s | 0.9 min, ~2.2 min left
+  [ 59/200] year generated in   5 s | 0.9 min, ~2.1 min left
+  [ 60/200] year generated in   5 s | 0.9 min, ~2.2 min left
+  [ 61/200] year generated in   5 s | 0.9 min, ~2.2 min left
+  [ 62/200] year generated in   5 s | 0.9 min, ~2.1 min left
+  [ 63/200] year generated in   5 s | 0.9 min, ~2.1 min left
+  [ 64/200] year generated in   5 s | 1.0 min, ~2.1 min left
+  [ 65/200] year generated in   5 s | 1.0 min, ~2.0 min left
+  [ 66/200] year generated in   5 s | 1.0 min, ~2.0 min left
+  [ 67/200] year generated in   5 s | 1.0 min, ~1.9 min left
+  [ 68/200] year generated in   5 s | 1.0 min, ~1.9 min left
+  [ 69/200] year generated in   5 s | 1.0 min, ~1.9 min left
+  [ 70/200] year generated in   5 s | 1.0 min, ~1.9 min left
+  [ 71/200] year generated in   5 s | 1.0 min, ~1.9 min left
+  [ 72/200] year generated in   5 s | 1.0 min, ~1.8 min left
+  [ 73/200] year generated in   5 s | 1.0 min, ~1.8 min left
+  [ 74/200] year generated in   5 s | 1.1 min, ~1.8 min left
+  [ 75/200] year generated in   5 s | 1.1 min, ~1.8 min left
+  [ 76/200] year generated in   5 s | 1.1 min, ~1.7 min left
+  [ 77/200] year generated in   5 s | 1.1 min, ~1.7 min left
+  [ 78/200] year generated in   5 s | 1.1 min, ~1.7 min left
+  [ 79/200] year generated in   5 s | 1.1 min, ~1.6 min left
+  [ 80/200] year generated in   5 s | 1.1 min, ~1.7 min left
+  [ 81/200] year generated in   5 s | 1.1 min, ~1.7 min left
+  [ 82/200] year generated in   5 s | 1.1 min, ~1.6 min left
+  [ 83/200] year generated in   5 s | 1.1 min, ~1.6 min left
+  [ 84/200] year generated in   5 s | 1.1 min, ~1.6 min left
+  [ 85/200] year generated in   5 s | 1.1 min, ~1.5 min left
+  [ 86/200] year generated in   5 s | 1.2 min, ~1.5 min left
+  [ 87/200] year generated in   5 s | 1.2 min, ~1.5 min left
+  [ 88/200] year generated in   5 s | 1.2 min, ~1.5 min left
+  [ 89/200] year generated in   5 s | 1.2 min, ~1.5 min left
+  [ 90/200] year generated in   6 s | 1.2 min, ~1.5 min left
+  [ 91/200] year generated in   5 s | 1.2 min, ~1.5 min left
+  [ 92/200] year generated in   6 s | 1.2 min, ~1.4 min left
+  [ 93/200] year generated in   6 s | 1.2 min, ~1.4 min left
+  [ 94/200] year generated in   5 s | 1.2 min, ~1.4 min left
+  [ 95/200] year generated in   6 s | 1.2 min, ~1.4 min left
+  [ 96/200] year generated in   5 s | 1.2 min, ~1.3 min left
+  [ 97/200] year generated in   5 s | 1.2 min, ~1.3 min left
+  [ 98/200] year generated in   6 s | 1.3 min, ~1.3 min left
+  [ 99/200] year generated in   5 s | 1.3 min, ~1.3 min left
+  [100/200] year generated in   6 s | 1.3 min, ~1.3 min left
+  [101/200] year generated in   5 s | 1.3 min, ~1.3 min left
+  [102/200] year generated in   6 s | 1.3 min, ~1.3 min left
+  [103/200] year generated in   6 s | 1.3 min, ~1.2 min left
+  [104/200] year generated in   6 s | 1.3 min, ~1.2 min left
+  [105/200] year generated in   6 s | 1.3 min, ~1.2 min left
+  [106/200] year generated in   6 s | 1.3 min, ~1.2 min left
+  [107/200] year generated in   6 s | 1.3 min, ~1.2 min left
+  [108/200] year generated in   6 s | 1.3 min, ~1.1 min left
+  [109/200] year generated in   6 s | 1.3 min, ~1.1 min left
+  [110/200] year generated in   6 s | 1.4 min, ~1.1 min left
+  [111/200] year generated in   6 s | 1.4 min, ~1.1 min left
+  [112/200] year generated in   7 s | 1.4 min, ~1.1 min left
+  [113/200] year generated in  10 s | 1.5 min, ~1.2 min left
+  [114/200] year generated in  11 s | 1.5 min, ~1.2 min left
+  [115/200] year generated in  14 s | 1.6 min, ~1.2 min left
+  [116/200] year generated in  14 s | 1.6 min, ~1.1 min left
+  [117/200] year generated in  13 s | 1.6 min, ~1.1 min left
+  [118/200] year generated in  16 s | 1.6 min, ~1.1 min left
+  [119/200] year generated in  17 s | 1.6 min, ~1.1 min left
+  [120/200] year generated in  31 s | 1.9 min, ~1.3 min left
+  [121/200] year generated in  43 s | 2.1 min, ~1.4 min left
+  [122/200] year generated in  42 s | 2.1 min, ~1.4 min left
+  [123/200] year generated in  38 s | 2.1 min, ~1.3 min left
+  [124/200] year generated in  37 s | 2.1 min, ~1.3 min left
+  [125/200] year generated in  35 s | 2.1 min, ~1.3 min left
+  [126/200] year generated in  35 s | 2.1 min, ~1.3 min left
+  [127/200] year generated in  35 s | 2.1 min, ~1.2 min left
+  [128/200] year generated in  33 s | 2.2 min, ~1.2 min left
+  [129/200] year generated in  31 s | 2.2 min, ~1.2 min left
+  [130/200] year generated in  17 s | 2.2 min, ~1.2 min left
+  [131/200] year generated in   4 s | 2.2 min, ~1.2 min left
+  [132/200] year generated in   4 s | 2.2 min, ~1.1 min left
+  [133/200] year generated in   4 s | 2.2 min, ~1.1 min left
+  [134/200] year generated in   4 s | 2.2 min, ~1.1 min left
+  [135/200] year generated in   5 s | 2.2 min, ~1.1 min left
+  [136/200] year generated in   5 s | 2.2 min, ~1.0 min left
+  [137/200] year generated in   5 s | 2.2 min, ~1.0 min left
+  [138/200] year generated in   5 s | 2.3 min, ~1.0 min left
+  [139/200] year generated in   8 s | 2.3 min, ~1.0 min left
+  [140/200] year generated in  13 s | 2.4 min, ~1.0 min left
+  [141/200] year generated in 575 s | 11.8 min, ~4.9 min left
+  [142/200] year generated in 592 s | 12.1 min, ~4.9 min left
+  [143/200] year generated in 601 s | 12.2 min, ~4.9 min left
+  [144/200] year generated in 605 s | 12.3 min, ~4.8 min left
+  [145/200] year generated in 611 s | 12.4 min, ~4.7 min left
+  [146/200] year generated in 611 s | 12.4 min, ~4.6 min left
+  [147/200] year generated in 612 s | 12.4 min, ~4.5 min left
+  [148/200] year generated in 616 s | 12.5 min, ~4.4 min left
+  [149/200] year generated in 617 s | 12.6 min, ~4.3 min left
+  [150/200] year generated in 627 s | 12.9 min, ~4.3 min left
+  [151/200] year generated in  70 s | 13.0 min, ~4.2 min left
+  [152/200] year generated in  53 s | 13.0 min, ~4.1 min left
+  [153/200] year generated in  44 s | 13.0 min, ~4.0 min left
+  [154/200] year generated in  40 s | 13.0 min, ~3.9 min left
+  [155/200] year generated in  34 s | 13.0 min, ~3.8 min left
+  [156/200] year generated in  34 s | 13.0 min, ~3.7 min left
+  [157/200] year generated in  34 s | 13.0 min, ~3.6 min left
+  [158/200] year generated in  29 s | 13.0 min, ~3.5 min left
+  [159/200] year generated in  29 s | 13.1 min, ~3.4 min left
+  [160/200] year generated in  27 s | 13.3 min, ~3.3 min left
+  [161/200] year generated in  22 s | 13.3 min, ~3.2 min left
+  [162/200] year generated in  22 s | 13.3 min, ~3.1 min left
+  [163/200] year generated in  21 s | 13.3 min, ~3.0 min left
+  [164/200] year generated in  22 s | 13.3 min, ~2.9 min left
+  [165/200] year generated in  21 s | 13.4 min, ~2.8 min left
+  [166/200] year generated in  22 s | 13.4 min, ~2.7 min left
+  [167/200] year generated in  21 s | 13.4 min, ~2.6 min left
+  [168/200] year generated in  21 s | 13.4 min, ~2.5 min left
+  [169/200] year generated in  19 s | 13.4 min, ~2.5 min left
+  [170/200] year generated in   8 s | 13.4 min, ~2.4 min left
+  [171/200] year generated in   9 s | 13.5 min, ~2.3 min left
+  [172/200] year generated in  11 s | 13.5 min, ~2.2 min left
+  [173/200] year generated in  12 s | 13.5 min, ~2.1 min left
+  [174/200] year generated in  14 s | 13.6 min, ~2.0 min left
+  [175/200] year generated in  16 s | 13.6 min, ~1.9 min left
+  [176/200] year generated in  18 s | 13.7 min, ~1.9 min left
+  [177/200] year generated in  18 s | 13.7 min, ~1.8 min left
+  [178/200] year generated in  28 s | 13.8 min, ~1.7 min left
+  [179/200] year generated in  30 s | 13.9 min, ~1.6 min left
+  [180/200] year generated in  42 s | 14.2 min, ~1.6 min left
+  [181/200] year generated in  48 s | 14.3 min, ~1.5 min left
+  [182/200] year generated in  47 s | 14.3 min, ~1.4 min left
+  [183/200] year generated in  50 s | 14.4 min, ~1.3 min left
+  [184/200] year generated in  48 s | 14.4 min, ~1.3 min left
+  [185/200] year generated in  48 s | 14.5 min, ~1.2 min left
+  [186/200] year generated in  47 s | 14.5 min, ~1.1 min left
+  [187/200] year generated in  47 s | 14.5 min, ~1.0 min left
+  [188/200] year generated in  49 s | 14.7 min, ~0.9 min left
+  [189/200] year generated in  53 s | 14.8 min, ~0.9 min left
+  [190/200] year generated in  51 s | 15.0 min, ~0.8 min left
+  [191/200] year generated in  45 s | 15.1 min, ~0.7 min left
+  [192/200] year generated in  45 s | 15.1 min, ~0.6 min left
+  [193/200] year generated in  45 s | 15.2 min, ~0.5 min left
+  [194/200] year generated in  45 s | 15.2 min, ~0.5 min left
+  [195/200] year generated in  46 s | 15.2 min, ~0.4 min left
+  [196/200] year generated in  46 s | 15.2 min, ~0.3 min left
+  [197/200] year generated in  46 s | 15.3 min, ~0.2 min left
+  [198/200] year generated in  36 s | 15.3 min, ~0.2 min left
+  [199/200] year generated in  30 s | 15.3 min, ~0.1 min left
+  [200/200] year generated in  17 s | 15.3 min, ~0.0 min left
+Dodoma: month balance ...
+  R0 = 14.4 kWp, every month balances in 99 % of years from 18.5 kWp, R_s = 1.46
+Dodoma: curve over 31 arrays (14.4-57.6 kWp) ...
+  [ 1/31]    14.4 kWp  E99   1084.5 kWh  failing cycles   82.2 per year   1.3 min
+  [ 2/31]    15.8 kWp  E99    654.4 kWh  failing cycles   49.7 per year   2.6 min
+  [ 3/31]    17.3 kWp  E99    415.4 kWh  failing cycles   31.2 per year   3.9 min
+  [ 4/31]    18.7 kWp  E99    310.2 kWh  failing cycles   20.7 per year   5.1 min
+  [ 5/31]    20.2 kWp  E99    252.2 kWh  failing cycles   14.5 per year   6.0 min
+  [ 6/31]    21.6 kWp  E99    228.6 kWh  failing cycles   10.4 per year   6.9 min
+  [ 7/31]    23.0 kWp  E99    213.6 kWh  failing cycles    7.6 per year   7.5 min
+  [ 8/31]    24.5 kWp  E99    200.6 kWh  failing cycles    5.8 per year   8.3 min
+  [ 9/31]    25.9 kWp  E99    187.6 kWh  failing cycles    4.6 per year   8.8 min
+  [10/31]    27.4 kWp  E99    174.6 kWh  failing cycles    3.5 per year   9.3 min
+  [11/31]    28.8 kWp  E99    161.9 kWh  failing cycles    2.8 per year   10.8 min
+  [12/31]    30.2 kWp  E99    149.1 kWh  failing cycles    2.3 per year   11.1 min
+  [13/31]    31.7 kWp  E99    136.4 kWh  failing cycles    1.9 per year   12.2 min
+  [14/31]    33.1 kWp  E99    127.3 kWh  failing cycles    1.5 per year   12.9 min
+  [15/31]    34.6 kWp  E99    120.2 kWh  failing cycles    1.3 per year   13.3 min
+  [16/31]    36.0 kWp  E99    115.3 kWh  failing cycles    1.1 per year   14.1 min
+  [17/31]    37.4 kWp  E99    110.9 kWh  failing cycles    0.9 per year   14.7 min
+  [18/31]    38.9 kWp  E99    106.5 kWh  failing cycles    0.8 per year   15.5 min
+  [19/31]    40.3 kWp  E99    102.0 kWh  failing cycles    0.7 per year   16.0 min
+  [20/31]    41.8 kWp  E99     97.8 kWh  failing cycles    0.6 per year   16.9 min
+  [21/31]    43.2 kWp  E99     93.1 kWh  failing cycles    0.5 per year   17.6 min
+  [22/31]    44.6 kWp  E99     88.8 kWh  failing cycles    0.5 per year   18.7 min
+  [23/31]    46.1 kWp  E99     86.2 kWh  failing cycles    0.4 per year   19.6 min
+  [24/31]    47.5 kWp  E99     83.5 kWh  failing cycles    0.4 per year   19.9 min
+  [25/31]    49.0 kWp  E99     80.8 kWh  failing cycles    0.3 per year   20.4 min
+  [26/31]    50.4 kWp  E99     78.1 kWh  failing cycles    0.3 per year   20.7 min
+  [27/31]    51.8 kWp  E99     75.4 kWh  failing cycles    0.3 per year   21.3 min
+  [28/31]    53.3 kWp  E99     72.3 kWh  failing cycles    0.2 per year   21.7 min
+  [29/31]    54.7 kWp  E99     70.0 kWh  failing cycles    0.2 per year   22.1 min
+  [30/31]    56.2 kWp  E99     68.4 kWh  failing cycles    0.2 per year   22.5 min
+  [31/31]    57.6 kWp  E99     66.9 kWh  failing cycles    0.1 per year   23.0 min
+Dodoma: design for N = [1 2 5 10 20] failing cycles per year ...
+  N =    1:    36.5 kWp (2.54 x R0)  battery   113.7 kWh usable, charging limit 63 kW, 2 passes
+  N =    2:    31.2 kWp (2.17 x R0)  battery   140.4 kWh usable, charging limit 78 kW, 2 passes
+  N =    5:    25.4 kWp (1.76 x R0)  battery   192.4 kWh usable, charging limit 107 kW, 2 passes
+  N =   10:    21.8 kWp (1.51 x R0)  battery   226.5 kWh usable, charging limit 126 kW, 2 passes
+  N =   20:    18.9 kWp (1.31 x R0)  battery   302.7 kWh usable, charging limit 168 kW, 2 passes
+
+Dodoma, 100 households, demand 57.3 kWh/day (critical 18.6), 200 years, R_s = 1.46
+  R0 = 14.4 kWp (worst month of the mean year); every month balances in 99 % of years from 18.5 kWp
+
+  curve: battery covering a share of years (usable kWh), unlimited charging power
+    xR0     kWp    /hh     r  months fail/yr     E90%     E95%     E99%   days  E_crit   P kW  spill  longest
+   1.00    14.4   0.14  1.25     20%    82.2    660.6    776.6   1084.5  18.93    19.7    8.6    14%    64.9d
+   1.10    15.8   0.16  1.37     66%    49.7    388.5    493.0    654.4  11.42    18.3    8.6    22%    29.4d
+   1.20    17.3   0.17  1.50     90%    31.2    275.5    329.5    415.4   7.25    16.9    8.6    29%    15.8d
+   1.30    18.7   0.19  1.62    100%    20.7    219.7    254.4    310.2   5.41    15.6    8.6    34%     9.8d
+   1.40    20.2   0.20  1.75    100%    14.5    179.4    226.1    252.2   4.40    14.3    8.6    39%     6.9d
+   1.50    21.6   0.22  1.87    100%    10.4    150.7    198.5    228.6   3.99    14.3    8.6    43%     5.8d
+   1.60    23.0   0.23  2.00    100%     7.6    133.5    171.8    213.6   3.73    14.2    8.6    46%     4.8d
+   1.70    24.5   0.24  2.12    100%     5.8    127.1    153.5    200.6   3.50    14.2    8.6    50%     3.8d
+   1.80    25.9   0.26  2.25    100%     4.6    116.7    142.3    187.6   3.27    14.2    8.6    52%     2.9d
+   1.90    27.4   0.27  2.37    100%     3.5    109.4    129.7    174.6   3.05    14.2    8.6    55%     2.8d
+   2.00    28.8   0.29  2.50    100%     2.8    100.9    120.6    161.9   2.83    14.2    8.6    57%     1.9d
+   2.10    30.2   0.30  2.62    100%     2.3     96.0    113.9    149.1   2.60    14.1    8.6    59%     1.9d
+   2.20    31.7   0.32  2.75    100%     1.9     90.2    108.2    136.4   2.38    14.1    8.6    61%     1.8d
+   2.30    33.1   0.33  2.87    100%     1.5     86.9    101.4    127.3   2.22    14.1    8.6    63%     1.8d
+   2.40    34.6   0.35  3.00    100%     1.3     84.9     96.5    120.2   2.10    14.1    8.6    64%     1.8d
+   2.50    36.0   0.36  3.12    100%     1.1     81.7     92.7    115.3   2.01    14.1    8.6    66%     1.7d
+   2.60    37.4   0.37  3.25    100%     0.9     79.2     88.6    110.9   1.94    14.1    8.6    67%     1.0d
+   2.70    38.9   0.39  3.37    100%     0.8     76.5     85.6    106.5   1.86    14.1    8.6    68%     0.9d
+   2.80    40.3   0.40  3.50    100%     0.7     72.9     82.6    102.0   1.78    14.1    8.6    69%     0.9d
+   2.90    41.8   0.42  3.62    100%     0.6     70.4     78.5     97.8   1.71    14.0    8.6    71%     0.9d
+   3.00    43.2   0.43  3.75    100%     0.5     68.4     74.6     93.1   1.62    14.0    8.6    72%     0.9d
+   3.10    44.6   0.45  3.87    100%     0.5     66.2     72.0     88.8   1.55    14.0    8.6    72%     0.9d
+   3.20    46.1   0.46  4.00    100%     0.4     64.3     70.2     86.2   1.50    14.0    8.6    73%     0.8d
+   3.30    47.5   0.48  4.12    100%     0.4     62.4     68.2     83.5   1.46    14.0    8.6    74%     0.8d
+   3.40    49.0   0.49  4.25    100%     0.3     60.6     66.6     80.8   1.41    14.0    8.6    75%     0.8d
+   3.50    50.4   0.50  4.37    100%     0.3     60.0     65.2     78.1   1.36    14.0    8.6    76%     0.8d
+   3.60    51.8   0.52  4.50    100%     0.3     58.9     63.5     75.4   1.32    14.0    8.6    76%     0.8d
+   3.70    53.3   0.53  4.62    100%     0.2     58.4     62.2     72.3   1.26    14.0    8.6    77%     0.8d
+   3.80    54.7   0.55  4.75    100%     0.2     58.1     60.8     70.0   1.22    14.0    8.6    78%     0.8d
+   3.90    56.2   0.56  4.87    100%     0.2     58.1     59.9     68.4   1.19    13.9    8.6    78%     0.8d
+   4.00    57.6   0.58  5.00    100%     0.1     57.8     59.4     66.9   1.17    13.9    8.6    79%     0.8d
+
+  designs: array refills one night from empty on all but N days a year; battery covers 99 % of years
+      N     kWp   xR0    /hh     r E usable   E nom.   days   P kW P_ch kW  E_crit  cycles  spill  longest fail/yr
+      1    36.5  2.54   0.37  3.17    113.7    126.3   1.98    8.6      63    14.1     118    66%     1.0d     1.0
+      2    31.2  2.17   0.31  2.71    140.4    156.0   2.45    8.6      78    14.1      96    61%     1.8d     2.0
+      5    25.4  1.76   0.25  2.20    192.4    213.8   3.36    8.6     107    14.2      71    51%     2.9d     5.0  <- design
+     10    21.8  1.51   0.22  1.89    226.5    251.6   3.95    8.6     126    14.3      61    43%     5.0d    10.0
+     20    18.9  1.31   0.19  1.64    302.7    336.3   5.28    8.6     168    15.4      46    35%     9.0d    19.9
+
+  design (N = 5):
+    array    25.4 kWp (0.25 per household, 1.76 x R0), annual output / demand r = 2.20
+    battery  192.4 kWh usable +/- 9.3 (s.e.), 213.8 kWh nominal, 3.36 days of demand
+             discharging 8.6 kW, charging 107 kW (0.5 C)
+    critical load only would need 14.2 kWh usable; 71 cycles per year, spilled 51 % of PV
+
+Dodoma: testing the design on 50 new years
+Starting parallel pool (parpool) using the 'Processes' profile ...
+IdleTimeout has been reached.
+Parallel pool using the 'Processes' profile is shutting down.
+07-Oct-2026 16:00:17: Job Queued. Waiting for parallel pool job with ID 3 to start ...
+07-Oct-2026 16:01:19: Connected to 10 of 12 parallel pool workers.
+Connected to parallel pool with 12 workers.
+  Dodoma test [1/5] life   104  E_req   155.3 kWh (crit   14.0)  P   8.4 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.27 | pass 1/1 (100.0 %)    83 s | 4.1 min done, ~16.5 min left
+  Dodoma test [2/5] life   101  E_req   138.8 kWh (crit   14.0)  P   8.6 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.35 | pass 2/2 (100.0 %)    83 s | 4.1 min done, ~6.2 min left
+  Dodoma test [3/5] life   103  E_req   119.2 kWh (crit   14.0)  P   8.4 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.44 | pass 3/3 (100.0 %)    83 s | 4.1 min done, ~2.8 min left
+  Dodoma test [4/5] life   102  E_req    84.6 kWh (crit   14.1)  P   8.7 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.60 | pass 4/4 (100.0 %)    83 s | 4.1 min done, ~1.0 min left
+  Dodoma test [5/5] life   105  E_req   174.9 kWh (crit   14.2)  P   8.5 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.18 | pass 5/5 (100.0 %)    84 s | 4.1 min done, ~0.0 min left
+  Dodoma test 5 lifetimes in 4.1 min
+  98.0 % of 50 new years with nothing unserved (expect 99.0 +/- 1.4 %), deferrable served 100.0 %
+Saved Results/SystemSizing_dodoma.mat (57 min)
+
+================================================================ SUMMARY
+array refills a night on all but N days a year, battery covers 99 % of years (empirical), 100 households
+finished 07-Oct-2026 16:03:23 after 1.0 h
+  Dodoma   N = 5:    25.4 kWp (1.76 x R0, 0.25/hh)    192.4 kWh usable (3.36 days)    8.6 kW  critical  14.2 kWh  test  98.0 %
+validate_system started 07-Oct-2026 16:03:26
+
+================================================================ DODOMA
+Cached NASA data: Dodoma (2005-2024)
+Dodoma: loading 200 simulated years from C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Results\Bank_dodoma.mat
+Dodoma: month balance ...
+  R0 = 14.4 kWp, every month balances in 99 % of years from 18.5 kWp, R_s = 1.46
+Dodoma: curve over 31 arrays (14.4-57.6 kWp) ...
+  [ 1/31]    14.4 kWp  E99   1084.5 kWh  failing cycles   82.2 per year   0.3 min
+  [ 2/31]    15.8 kWp  E99    654.4 kWh  failing cycles   49.7 per year   0.6 min
+  [ 3/31]    17.3 kWp  E99    415.4 kWh  failing cycles   31.2 per year   1.0 min
+  [ 4/31]    18.7 kWp  E99    310.2 kWh  failing cycles   20.7 per year   1.3 min
+  [ 5/31]    20.2 kWp  E99    252.2 kWh  failing cycles   14.5 per year   1.6 min
+  [ 6/31]    21.6 kWp  E99    228.6 kWh  failing cycles   10.4 per year   2.0 min
+  [ 7/31]    23.0 kWp  E99    213.6 kWh  failing cycles    7.6 per year   2.3 min
+  [ 8/31]    24.5 kWp  E99    200.6 kWh  failing cycles    5.8 per year   2.6 min
+  [ 9/31]    25.9 kWp  E99    187.6 kWh  failing cycles    4.6 per year   3.0 min
+  [10/31]    27.4 kWp  E99    174.6 kWh  failing cycles    3.5 per year   3.3 min
+  [11/31]    28.8 kWp  E99    161.9 kWh  failing cycles    2.8 per year   3.5 min
+  [12/31]    30.2 kWp  E99    149.1 kWh  failing cycles    2.3 per year   3.8 min
+  [13/31]    31.7 kWp  E99    136.4 kWh  failing cycles    1.9 per year   4.1 min
+  [14/31]    33.1 kWp  E99    127.3 kWh  failing cycles    1.5 per year   4.5 min
+  [15/31]    34.6 kWp  E99    120.2 kWh  failing cycles    1.3 per year   4.8 min
+  [16/31]    36.0 kWp  E99    115.3 kWh  failing cycles    1.1 per year   5.1 min
+  [17/31]    37.4 kWp  E99    110.9 kWh  failing cycles    0.9 per year   5.5 min
+  [18/31]    38.9 kWp  E99    106.5 kWh  failing cycles    0.8 per year   5.8 min
+  [19/31]    40.3 kWp  E99    102.0 kWh  failing cycles    0.7 per year   6.1 min
+  [20/31]    41.8 kWp  E99     97.8 kWh  failing cycles    0.6 per year   6.4 min
+  [21/31]    43.2 kWp  E99     93.1 kWh  failing cycles    0.5 per year   6.8 min
+  [22/31]    44.6 kWp  E99     88.8 kWh  failing cycles    0.5 per year   7.1 min
+  [23/31]    46.1 kWp  E99     86.2 kWh  failing cycles    0.4 per year   7.4 min
+  [24/31]    47.5 kWp  E99     83.5 kWh  failing cycles    0.4 per year   7.8 min
+  [25/31]    49.0 kWp  E99     80.8 kWh  failing cycles    0.3 per year   8.1 min
+  [26/31]    50.4 kWp  E99     78.1 kWh  failing cycles    0.3 per year   8.4 min
+  [27/31]    51.8 kWp  E99     75.4 kWh  failing cycles    0.3 per year   8.7 min
+  [28/31]    53.3 kWp  E99     72.3 kWh  failing cycles    0.2 per year   9.0 min
+  [29/31]    54.7 kWp  E99     70.0 kWh  failing cycles    0.2 per year   9.3 min
+  [30/31]    56.2 kWp  E99     68.4 kWh  failing cycles    0.2 per year   9.6 min
+  [31/31]    57.6 kWp  E99     66.9 kWh  failing cycles    0.1 per year   10.0 min
+Dodoma: design for N = [1 2 5 10 20] failing cycles per year ...
+  N =    1:    36.5 kWp (2.54 x R0)  battery   113.7 kWh usable, charging limit 63 kW, 2 passes
+  N =    2:    31.2 kWp (2.17 x R0)  battery   140.4 kWh usable, charging limit 78 kW, 2 passes
+  N =    5:    25.4 kWp (1.76 x R0)  battery   192.4 kWh usable, charging limit 107 kW, 2 passes
+  N =   10:    21.8 kWp (1.51 x R0)  battery   226.5 kWh usable, charging limit 126 kW, 2 passes
+  N =   20:    18.9 kWp (1.31 x R0)  battery   302.7 kWh usable, charging limit 168 kW, 2 passes
+
+Dodoma, 100 households, demand 57.3 kWh/day (critical 18.6), 200 years, R_s = 1.46
+  R0 = 14.4 kWp (worst month of the mean year); every month balances in 99 % of years from 18.5 kWp
+
+  curve: battery covering a share of years (usable kWh), unlimited charging power
+    xR0     kWp    /hh     r  months fail/yr     E90%     E95%     E99%   days  E_crit   P kW  spill  longest
+   1.00    14.4   0.14  1.25     20%    82.2    660.6    776.6   1084.5  18.93    19.7    8.6    14%    64.9d
+   1.10    15.8   0.16  1.37     66%    49.7    388.5    493.0    654.4  11.42    18.3    8.6    22%    29.4d
+   1.20    17.3   0.17  1.50     90%    31.2    275.5    329.5    415.4   7.25    16.9    8.6    29%    15.8d
+   1.30    18.7   0.19  1.62    100%    20.7    219.7    254.4    310.2   5.41    15.6    8.6    34%     9.8d
+   1.40    20.2   0.20  1.75    100%    14.5    179.4    226.1    252.2   4.40    14.3    8.6    39%     6.9d
+   1.50    21.6   0.22  1.87    100%    10.4    150.7    198.5    228.6   3.99    14.3    8.6    43%     5.8d
+   1.60    23.0   0.23  2.00    100%     7.6    133.5    171.8    213.6   3.73    14.2    8.6    46%     4.8d
+   1.70    24.5   0.24  2.12    100%     5.8    127.1    153.5    200.6   3.50    14.2    8.6    50%     3.8d
+   1.80    25.9   0.26  2.25    100%     4.6    116.7    142.3    187.6   3.27    14.2    8.6    52%     2.9d
+   1.90    27.4   0.27  2.37    100%     3.5    109.4    129.7    174.6   3.05    14.2    8.6    55%     2.8d
+   2.00    28.8   0.29  2.50    100%     2.8    100.9    120.6    161.9   2.83    14.2    8.6    57%     1.9d
+   2.10    30.2   0.30  2.62    100%     2.3     96.0    113.9    149.1   2.60    14.1    8.6    59%     1.9d
+   2.20    31.7   0.32  2.75    100%     1.9     90.2    108.2    136.4   2.38    14.1    8.6    61%     1.8d
+   2.30    33.1   0.33  2.87    100%     1.5     86.9    101.4    127.3   2.22    14.1    8.6    63%     1.8d
+   2.40    34.6   0.35  3.00    100%     1.3     84.9     96.5    120.2   2.10    14.1    8.6    64%     1.8d
+   2.50    36.0   0.36  3.12    100%     1.1     81.7     92.7    115.3   2.01    14.1    8.6    66%     1.7d
+   2.60    37.4   0.37  3.25    100%     0.9     79.2     88.6    110.9   1.94    14.1    8.6    67%     1.0d
+   2.70    38.9   0.39  3.37    100%     0.8     76.5     85.6    106.5   1.86    14.1    8.6    68%     0.9d
+   2.80    40.3   0.40  3.50    100%     0.7     72.9     82.6    102.0   1.78    14.1    8.6    69%     0.9d
+   2.90    41.8   0.42  3.62    100%     0.6     70.4     78.5     97.8   1.71    14.0    8.6    71%     0.9d
+   3.00    43.2   0.43  3.75    100%     0.5     68.4     74.6     93.1   1.62    14.0    8.6    72%     0.9d
+   3.10    44.6   0.45  3.87    100%     0.5     66.2     72.0     88.8   1.55    14.0    8.6    72%     0.9d
+   3.20    46.1   0.46  4.00    100%     0.4     64.3     70.2     86.2   1.50    14.0    8.6    73%     0.8d
+   3.30    47.5   0.48  4.12    100%     0.4     62.4     68.2     83.5   1.46    14.0    8.6    74%     0.8d
+   3.40    49.0   0.49  4.25    100%     0.3     60.6     66.6     80.8   1.41    14.0    8.6    75%     0.8d
+   3.50    50.4   0.50  4.37    100%     0.3     60.0     65.2     78.1   1.36    14.0    8.6    76%     0.8d
+   3.60    51.8   0.52  4.50    100%     0.3     58.9     63.5     75.4   1.32    14.0    8.6    76%     0.8d
+   3.70    53.3   0.53  4.62    100%     0.2     58.4     62.2     72.3   1.26    14.0    8.6    77%     0.8d
+   3.80    54.7   0.55  4.75    100%     0.2     58.1     60.8     70.0   1.22    14.0    8.6    78%     0.8d
+   3.90    56.2   0.56  4.87    100%     0.2     58.1     59.9     68.4   1.19    13.9    8.6    78%     0.8d
+   4.00    57.6   0.58  5.00    100%     0.1     57.8     59.4     66.9   1.17    13.9    8.6    79%     0.8d
+
+  designs: array refills one night from empty on all but N days a year; battery covers 99 % of years
+      N     kWp   xR0    /hh     r E usable   E nom.   days   P kW P_ch kW  E_crit  cycles  spill  longest fail/yr
+      1    36.5  2.54   0.37  3.17    113.7    126.3   1.98    8.6      63    14.1     118    66%     1.0d     1.0
+      2    31.2  2.17   0.31  2.71    140.4    156.0   2.45    8.6      78    14.1      96    61%     1.8d     2.0
+      5    25.4  1.76   0.25  2.20    192.4    213.8   3.36    8.6     107    14.2      71    51%     2.9d     5.0  <- design
+     10    21.8  1.51   0.22  1.89    226.5    251.6   3.95    8.6     126    14.3      61    43%     5.0d    10.0
+     20    18.9  1.31   0.19  1.64    302.7    336.3   5.28    8.6     168    15.4      46    35%     9.0d    19.9
+
+  design (N = 5):
+    array    25.4 kWp (0.25 per household, 1.76 x R0), annual output / demand r = 2.20
+    battery  192.4 kWh usable +/- 9.3 (s.e.), 213.8 kWh nominal, 3.36 days of demand
+             discharging 8.6 kW, charging 107 kW (0.5 C)
+    critical load only would need 14.2 kWh usable; 71 cycles per year, spilled 51 % of PV
+
+Dodoma: testing the design on 50 new years
+  Dodoma test [1/5] life   105  E_req   174.9 kWh (crit   14.2)  P   8.5 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.18 | pass 1/1 (100.0 %)    39 s | 0.7 min done, ~2.7 min left
+  Dodoma test [2/5] life   103  E_req   119.2 kWh (crit   14.0)  P   8.4 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.44 | pass 2/2 (100.0 %)    39 s | 0.7 min done, ~1.0 min left
+  Dodoma test [3/5] life   101  E_req   138.8 kWh (crit   14.0)  P   8.6 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.35 | pass 3/3 (100.0 %)    39 s | 0.7 min done, ~0.5 min left
+  Dodoma test [4/5] life   104  E_req   155.3 kWh (crit   14.0)  P   8.4 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.27 | pass 4/4 (100.0 %)    39 s | 0.7 min done, ~0.2 min left
+  Dodoma test [5/5] life   102  E_req    84.6 kWh (crit   14.1)  P   8.7 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.60 | pass 5/5 (100.0 %)    40 s | 0.7 min done, ~0.0 min left
+  Dodoma test 5 lifetimes in 0.7 min
+  98.0 % of 50 new years with nothing unserved (expect 99.0 +/- 1.4 %), deferrable served 100.0 %
+Saved Results/SystemSizing_dodoma.mat (18 min)
+
+================================================================ SUMMARY
+array refills a night on all but N days a year, battery covers 99 % of years (empirical), 100 households
+finished 07-Oct-2026 16:21:18 after 0.3 h
+  Dodoma   N = 5:    25.4 kWp (1.76 x R0, 0.25/hh)    192.4 kWh usable (3.36 days)    8.6 kW  critical  14.2 kWh  test  98.0 %
+validate_system started 07-Oct-2026 16:21:19
+
+================================================================ DODOMA
+Cached NASA data: Dodoma (2005-2024)
+Dodoma: loading 200 simulated years from C:\Users\aweso\Documents\Universitet\E4\EIEN90\Project\MATLAB\Results\Bank_dodoma.mat
+Dodoma: month balance ...
+  R0 = 14.4 kWp, every month balances in 99 % of years from 18.5 kWp, R_s = 1.46
+Dodoma: curve over 31 arrays (14.4-57.6 kWp) ...
+  [ 1/31]    14.4 kWp  E99   1084.5 kWh  failing cycles   82.2 per year   0.5 min
+  [ 2/31]    15.8 kWp  E99    654.4 kWh  failing cycles   49.7 per year   0.9 min
+  [ 3/31]    17.3 kWp  E99    415.4 kWh  failing cycles   31.2 per year   1.5 min
+  [ 4/31]    18.7 kWp  E99    310.2 kWh  failing cycles   20.7 per year   1.9 min
+  [ 5/31]    20.2 kWp  E99    252.2 kWh  failing cycles   14.5 per year   2.3 min
+  [ 6/31]    21.6 kWp  E99    228.6 kWh  failing cycles   10.4 per year   2.6 min
+  [ 7/31]    23.0 kWp  E99    213.6 kWh  failing cycles    7.6 per year   3.1 min
+  [ 8/31]    24.5 kWp  E99    200.6 kWh  failing cycles    5.8 per year   3.5 min
+  [ 9/31]    25.9 kWp  E99    187.6 kWh  failing cycles    4.6 per year   3.8 min
+  [10/31]    27.4 kWp  E99    174.6 kWh  failing cycles    3.5 per year   4.1 min
+  [11/31]    28.8 kWp  E99    161.9 kWh  failing cycles    2.8 per year   4.4 min
+  [12/31]    30.2 kWp  E99    149.1 kWh  failing cycles    2.3 per year   4.6 min
+  [13/31]    31.7 kWp  E99    136.4 kWh  failing cycles    1.9 per year   5.0 min
+  [14/31]    33.1 kWp  E99    127.3 kWh  failing cycles    1.5 per year   5.3 min
+  [15/31]    34.6 kWp  E99    120.2 kWh  failing cycles    1.3 per year   5.7 min
+  [16/31]    36.0 kWp  E99    115.3 kWh  failing cycles    1.1 per year   6.2 min
+  [17/31]    37.4 kWp  E99    110.9 kWh  failing cycles    0.9 per year   6.5 min
+  [18/31]    38.9 kWp  E99    106.5 kWh  failing cycles    0.8 per year   6.9 min
+  [19/31]    40.3 kWp  E99    102.0 kWh  failing cycles    0.7 per year   7.3 min
+  [20/31]    41.8 kWp  E99     97.8 kWh  failing cycles    0.6 per year   7.7 min
+  [21/31]    43.2 kWp  E99     93.1 kWh  failing cycles    0.5 per year   8.1 min
+  [22/31]    44.6 kWp  E99     88.8 kWh  failing cycles    0.5 per year   8.5 min
+  [23/31]    46.1 kWp  E99     86.2 kWh  failing cycles    0.4 per year   9.0 min
+  [24/31]    47.5 kWp  E99     83.5 kWh  failing cycles    0.4 per year   9.3 min
+  [25/31]    49.0 kWp  E99     80.8 kWh  failing cycles    0.3 per year   9.6 min
+  [26/31]    50.4 kWp  E99     78.1 kWh  failing cycles    0.3 per year   10.1 min
+  [27/31]    51.8 kWp  E99     75.4 kWh  failing cycles    0.3 per year   10.5 min
+  [28/31]    53.3 kWp  E99     72.3 kWh  failing cycles    0.2 per year   10.9 min
+  [29/31]    54.7 kWp  E99     70.0 kWh  failing cycles    0.2 per year   11.3 min
+  [30/31]    56.2 kWp  E99     68.4 kWh  failing cycles    0.2 per year   11.9 min
+  [31/31]    57.6 kWp  E99     66.9 kWh  failing cycles    0.1 per year   12.3 min
+Dodoma: design for N = [1 2 5 10 20] failing cycles per year ...
+  N =    1:    36.5 kWp (2.54 x R0)  battery   113.7 kWh usable, charging limit 63 kW, 2 passes
+  N =    2:    31.2 kWp (2.17 x R0)  battery   140.4 kWh usable, charging limit 78 kW, 2 passes
+  N =    5:    25.4 kWp (1.76 x R0)  battery   192.4 kWh usable, charging limit 107 kW, 2 passes
+  N =   10:    21.8 kWp (1.51 x R0)  battery   226.5 kWh usable, charging limit 126 kW, 2 passes
+  N =   20:    18.9 kWp (1.31 x R0)  battery   302.7 kWh usable, charging limit 168 kW, 2 passes
+
+Dodoma, 100 households, demand 57.3 kWh/day (critical 18.6), 200 years, R_s = 1.46
+  R0 = 14.4 kWp (worst month of the mean year); every month balances in 99 % of years from 18.5 kWp
+
+  curve: battery covering a share of years (usable kWh), unlimited charging power
+    xR0     kWp    /hh     r  months fail/yr     E90%     E95%     E99%   days  E_crit   P kW  spill  longest
+   1.00    14.4   0.14  1.25     20%    82.2    660.6    776.6   1084.5  18.93    19.7    8.6    14%    64.9d
+   1.10    15.8   0.16  1.37     66%    49.7    388.5    493.0    654.4  11.42    18.3    8.6    22%    29.4d
+   1.20    17.3   0.17  1.50     90%    31.2    275.5    329.5    415.4   7.25    16.9    8.6    29%    15.8d
+   1.30    18.7   0.19  1.62    100%    20.7    219.7    254.4    310.2   5.41    15.6    8.6    34%     9.8d
+   1.40    20.2   0.20  1.75    100%    14.5    179.4    226.1    252.2   4.40    14.3    8.6    39%     6.9d
+   1.50    21.6   0.22  1.87    100%    10.4    150.7    198.5    228.6   3.99    14.3    8.6    43%     5.8d
+   1.60    23.0   0.23  2.00    100%     7.6    133.5    171.8    213.6   3.73    14.2    8.6    46%     4.8d
+   1.70    24.5   0.24  2.12    100%     5.8    127.1    153.5    200.6   3.50    14.2    8.6    50%     3.8d
+   1.80    25.9   0.26  2.25    100%     4.6    116.7    142.3    187.6   3.27    14.2    8.6    52%     2.9d
+   1.90    27.4   0.27  2.37    100%     3.5    109.4    129.7    174.6   3.05    14.2    8.6    55%     2.8d
+   2.00    28.8   0.29  2.50    100%     2.8    100.9    120.6    161.9   2.83    14.2    8.6    57%     1.9d
+   2.10    30.2   0.30  2.62    100%     2.3     96.0    113.9    149.1   2.60    14.1    8.6    59%     1.9d
+   2.20    31.7   0.32  2.75    100%     1.9     90.2    108.2    136.4   2.38    14.1    8.6    61%     1.8d
+   2.30    33.1   0.33  2.87    100%     1.5     86.9    101.4    127.3   2.22    14.1    8.6    63%     1.8d
+   2.40    34.6   0.35  3.00    100%     1.3     84.9     96.5    120.2   2.10    14.1    8.6    64%     1.8d
+   2.50    36.0   0.36  3.12    100%     1.1     81.7     92.7    115.3   2.01    14.1    8.6    66%     1.7d
+   2.60    37.4   0.37  3.25    100%     0.9     79.2     88.6    110.9   1.94    14.1    8.6    67%     1.0d
+   2.70    38.9   0.39  3.37    100%     0.8     76.5     85.6    106.5   1.86    14.1    8.6    68%     0.9d
+   2.80    40.3   0.40  3.50    100%     0.7     72.9     82.6    102.0   1.78    14.1    8.6    69%     0.9d
+   2.90    41.8   0.42  3.62    100%     0.6     70.4     78.5     97.8   1.71    14.0    8.6    71%     0.9d
+   3.00    43.2   0.43  3.75    100%     0.5     68.4     74.6     93.1   1.62    14.0    8.6    72%     0.9d
+   3.10    44.6   0.45  3.87    100%     0.5     66.2     72.0     88.8   1.55    14.0    8.6    72%     0.9d
+   3.20    46.1   0.46  4.00    100%     0.4     64.3     70.2     86.2   1.50    14.0    8.6    73%     0.8d
+   3.30    47.5   0.48  4.12    100%     0.4     62.4     68.2     83.5   1.46    14.0    8.6    74%     0.8d
+   3.40    49.0   0.49  4.25    100%     0.3     60.6     66.6     80.8   1.41    14.0    8.6    75%     0.8d
+   3.50    50.4   0.50  4.37    100%     0.3     60.0     65.2     78.1   1.36    14.0    8.6    76%     0.8d
+   3.60    51.8   0.52  4.50    100%     0.3     58.9     63.5     75.4   1.32    14.0    8.6    76%     0.8d
+   3.70    53.3   0.53  4.62    100%     0.2     58.4     62.2     72.3   1.26    14.0    8.6    77%     0.8d
+   3.80    54.7   0.55  4.75    100%     0.2     58.1     60.8     70.0   1.22    14.0    8.6    78%     0.8d
+   3.90    56.2   0.56  4.87    100%     0.2     58.1     59.9     68.4   1.19    13.9    8.6    78%     0.8d
+   4.00    57.6   0.58  5.00    100%     0.1     57.8     59.4     66.9   1.17    13.9    8.6    79%     0.8d
+
+  designs: array refills one night from empty on all but N days a year; battery covers 99 % of years
+      N     kWp   xR0    /hh     r E usable   E nom.   days   P kW P_ch kW  E_crit  cycles  spill  longest fail/yr
+      1    36.5  2.54   0.37  3.17    113.7    126.3   1.98    8.6      63    14.1     118    66%     1.0d     1.0
+      2    31.2  2.17   0.31  2.71    140.4    156.0   2.45    8.6      78    14.1      96    61%     1.8d     2.0
+      5    25.4  1.76   0.25  2.20    192.4    213.8   3.36    8.6     107    14.2      71    51%     2.9d     5.0  <- design
+     10    21.8  1.51   0.22  1.89    226.5    251.6   3.95    8.6     126    14.3      61    43%     5.0d    10.0
+     20    18.9  1.31   0.19  1.64    302.7    336.3   5.28    8.6     168    15.4      46    35%     9.0d    19.9
+
+  design (N = 5):
+    array    25.4 kWp (0.25 per household, 1.76 x R0), annual output / demand r = 2.20
+    battery  192.4 kWh usable +/- 9.3 (s.e.), 213.8 kWh nominal, 3.36 days of demand
+             discharging 8.6 kW, charging 107 kW (0.5 C)
+    critical load only would need 14.2 kWh usable; 71 cycles per year, spilled 51 % of PV
+
+Dodoma: testing the design on 50 new years
+  Dodoma test [1/5] life   104  E_req   155.3 kWh (crit   14.0)  P   8.4 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.27 | pass 1/1 (100.0 %)    69 s | 1.2 min done, ~4.7 min left
+  Dodoma test [2/5] life   102  E_req    84.6 kWh (crit   14.1)  P   8.7 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.60 | pass 2/2 (100.0 %)    70 s | 1.2 min done, ~1.8 min left
+  Dodoma test [3/5] life   105  E_req   174.9 kWh (crit   14.2)  P   8.5 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.18 | pass 3/3 (100.0 %)    70 s | 1.2 min done, ~0.8 min left
+  Dodoma test [4/5] life   103  E_req   119.2 kWh (crit   14.0)  P   8.4 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.44 | pass 4/4 (100.0 %)    70 s | 1.2 min done, ~0.3 min left
+  Dodoma test [5/5] life   101  E_req   138.8 kWh (crit   14.0)  P   8.6 kW  PASS  unserved crit   0.00 kWh, deferrable served 100.0 %, min SOC 0.35 | pass 5/5 (100.0 %)    70 s | 1.2 min done, ~0.0 min left
+  Dodoma test 5 lifetimes in 1.2 min
+  98.0 % of 50 new years with nothing unserved (expect 99.0 +/- 1.4 %), deferrable served 100.0 %
+Saved Results/SystemSizing_dodoma.mat (22 min)
+
+================================================================ SUMMARY
+array refills a night on all but N days a year, battery covers 99 % of years (empirical), 100 households
+finished 07-Oct-2026 16:43:23 after 0.4 h
+  Dodoma   N = 5:    25.4 kWp (1.76 x R0, 0.25/hh)    192.4 kWh usable (3.36 days)    8.6 kW  critical  14.2 kWh  test  98.0 %
