@@ -19,3 +19,6 @@ MATLAB_backup_before_cleanup_*.zip
 # OS/editor junk
 .DS_Store
 Thumbs.db
+
+# Run log written by validate_system (contains local paths)
+MATLAB/Results/validate_system_log.txt
