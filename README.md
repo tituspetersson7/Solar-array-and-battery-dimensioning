@@ -73,9 +73,12 @@ weather and demand generators fit together, how reliability is defined and how t
 sized and validated) are mine. Most of the MATLAB code was generated with AI assistance,
 because the course is about solar power and battery storage systems, not MATLAB programming,
 and I chose not to spend the time learning the advanced MATLAB syntax. The course teacher
-was aware of this and fine with it. The project and its report were optional extras beyond
-the course requirements; I used the report mainly to keep track of a project this large, and
-wrote it with AI assistance as well.
+was aware of this and fine with it.
+
+The course required a presentation of the project. I made and presented it myself; AI helped
+with its formatting and design. The written report was an optional extra: I wrote it with AI
+assistance, to document the work in full detail and because I see potential in developing
+the project further.
 
 ## Licence
 
