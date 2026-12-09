@@ -23,6 +23,8 @@ A design based on one average year fails in the bad years. This project instead:
 The weather generator is validated against the NASA data it was fitted to, and the demand
 surrogate against held-out RAMP households (see the part READMEs).
 
+The full write-up, with theory, validation and results, is in [`docs/EIEN90_Report.pdf`](docs/EIEN90_Report.pdf).
+
 ## Sites
 
 The model is site-independent. NASA POWER is gridded data, so any coordinates work: a site
