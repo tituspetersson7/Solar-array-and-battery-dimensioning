@@ -66,6 +66,17 @@ Details, a script-by-script table and where each parameter lives are in
 [`MATLAB/README.md`](MATLAB/README.md), with more in
 [`Generator`](MATLAB/Generator/README.md) and [`Consumer`](MATLAB/Consumer/README.md).
 
+## How this was made
+
+The model design and the architecture of the work (which physical effects to model, how the
+weather and demand generators fit together, how reliability is defined and how the system is
+sized and validated) are mine. Most of the MATLAB code was generated with AI assistance,
+because the course is about solar power and battery storage systems, not MATLAB programming,
+and I chose not to spend the time learning the advanced MATLAB syntax. The course teacher
+was aware of this and fine with it. The project and its report were optional extras beyond
+the course requirements; I used the report mainly to keep track of a project this large, and
+wrote it with AI assistance as well.
+
 ## Licence
 
 MIT, see [LICENSE](LICENSE).
